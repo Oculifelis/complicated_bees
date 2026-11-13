@@ -27,7 +27,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public class ApiaryBlock extends com.accbdd.complicated_bees.port.PortEntityBlock {
-    private static final MapCodec<ApiaryBlock> CODEC = simpleCodec(props -> new ApiaryBlock());
 
     public static final String SCREEN_APIARY = "gui.complicated_bees.apiary";
 
@@ -37,11 +36,6 @@ public class ApiaryBlock extends com.accbdd.complicated_bees.port.PortEntityBloc
                 .requiresCorrectToolForDrops()
                 .strength(5, 6)
                 .sound(SoundType.METAL));
-    }
-
-    @Override
-    protected MapCodec<? extends com.accbdd.complicated_bees.port.PortEntityBlock> codec() {
-        return CODEC;
     }
 
     @Override

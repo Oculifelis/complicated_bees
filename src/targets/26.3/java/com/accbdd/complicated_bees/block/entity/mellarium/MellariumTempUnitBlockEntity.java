@@ -73,8 +73,8 @@ public class MellariumTempUnitBlockEntity extends AbstractMellariumBlockEntity i
         if (hasRecipe(stack)) {
             if (level.getRandom().nextFloat() < quickCheck.getRecipeFor(new MachineInput(new ContainerItems(new SimpleContainer(stack))), getLevel()).get().value().useChance()) {
                 getLogic().getController().ifPresent(controller -> {
-                    if (!stack.getItem().getCraftingRemainder().create().isEmpty()) {
-                        items.setStackInSlot(0, stack.getItem().getCraftingRemainder().create());
+                    if (!com.accbdd.complicated_bees.port.NativeFuel.remainder(stack).isEmpty()) {
+                        items.setStackInSlot(0, com.accbdd.complicated_bees.port.NativeFuel.remainder(stack));
                         controller.getLogic().clearConditionCache();
                         controller.getLogic().checkConditions();
                     } else {

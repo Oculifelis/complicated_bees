@@ -93,8 +93,9 @@ public abstract class BaseGeneratorBlockEntity extends com.accbdd.complicated_be
                 if (burnTime <= 0) {
                     return;
                 }
-                if (!fuel.getItem().getCraftingRemainder().create().isEmpty())
-                    items.setStackInSlot(SLOT, fuel.getItem().getCraftingRemainder().create());
+                ItemStack remainder = com.accbdd.complicated_bees.port.NativeFuel.remainder(fuel);
+                if (!remainder.isEmpty())
+                    items.setStackInSlot(SLOT, remainder);
                 else
                     items.extractItem(SLOT, 1, false);
             } else {

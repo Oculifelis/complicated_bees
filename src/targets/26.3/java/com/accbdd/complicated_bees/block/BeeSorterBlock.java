@@ -28,7 +28,6 @@ import com.accbdd.complicated_bees.port.ItemAccess;
 import org.jetbrains.annotations.Nullable;
 
 public class BeeSorterBlock extends com.accbdd.complicated_bees.port.PortEntityBlock {
-    private static final MapCodec<BeeSorterBlock> CODEC = simpleCodec(props -> new BeeSorterBlock());
 
     public static final BooleanProperty ENABLED = BlockStateProperties.ENABLED;
     public static final String SCREEN_BEE_SORTER = "gui.complicated_bees.bee_sorter";
@@ -37,11 +36,6 @@ public class BeeSorterBlock extends com.accbdd.complicated_bees.port.PortEntityB
         super(com.accbdd.complicated_bees.port.RegistrationContext.blockProperties()
                 .strength(3.5F)
                 .sound(SoundType.WOOD));
-    }
-
-    @Override
-    protected MapCodec<? extends com.accbdd.complicated_bees.port.PortEntityBlock> codec() {
-        return CODEC;
     }
 
     @Nullable

@@ -36,7 +36,6 @@ import org.jetbrains.annotations.Nullable;
 
 public class FurnaceGeneratorBlock extends com.accbdd.complicated_bees.port.PortEntityBlock {
 
-    private static final MapCodec<FurnaceGeneratorBlock> CODEC = simpleCodec(props -> new FurnaceGeneratorBlock());
 
     public static final String SCREEN_GENERATOR = "gui.complicated_bees.furnace_generator";
 
@@ -45,11 +44,6 @@ public class FurnaceGeneratorBlock extends com.accbdd.complicated_bees.port.Port
                 .strength(3.5F)
                 .requiresCorrectToolForDrops()
                 .sound(SoundType.METAL));
-    }
-
-    @Override
-    protected MapCodec<? extends com.accbdd.complicated_bees.port.PortEntityBlock> codec() {
-        return CODEC;
     }
 
     @Nullable

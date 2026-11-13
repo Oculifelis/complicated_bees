@@ -26,18 +26,12 @@ import com.accbdd.complicated_bees.port.ItemAccess;
 import org.jetbrains.annotations.Nullable;
 
 public class AutolyzerBlock extends com.accbdd.complicated_bees.port.PortEntityBlock {
-    private static final MapCodec<AutolyzerBlock> CODEC = simpleCodec(props -> new AutolyzerBlock());
 
     public AutolyzerBlock() {
         super(com.accbdd.complicated_bees.port.RegistrationContext.blockProperties()
                 .strength(3.5F)
                 .requiresCorrectToolForDrops()
                 .sound(SoundType.METAL));
-    }
-
-    @Override
-    protected MapCodec<? extends com.accbdd.complicated_bees.port.PortEntityBlock> codec() {
-        return CODEC;
     }
 
     @Nullable
