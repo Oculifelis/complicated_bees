@@ -30,10 +30,18 @@ public final class VerificationChecks {
     private static final String TARGET = "complicated_bees";
     private static final Logger LOG = LogUtils.getLogger();
     private static final DeferredRegister<Consumer<GameTestHelper>> FUNCTIONS = DeferredRegister.create(Registries.TEST_FUNCTION, ID);
-    private static final List<String> TESTS = List.of("registered_items_have_names_and_models", "recipe_resources_load");
+    private static final List<String> TESTS = List.of("registered_items_have_names_and_models", "recipe_resources_load",
+            "native_item_transactions", "native_filters_and_nested_views", "inventory_persistence", "native_energy_transactions",
+            "menu_slot_write_through", "native_generator_fuels");
     static {
         FUNCTIONS.register(TESTS.get(0), () -> VerificationChecks::items);
         FUNCTIONS.register(TESTS.get(1), () -> VerificationChecks::recipes);
+        FUNCTIONS.register(TESTS.get(2), () -> TransferChecks::items);
+        FUNCTIONS.register(TESTS.get(3), () -> TransferChecks::filters);
+        FUNCTIONS.register(TESTS.get(4), () -> TransferChecks::persistence);
+        FUNCTIONS.register(TESTS.get(5), () -> TransferChecks::energy);
+        FUNCTIONS.register(TESTS.get(6), () -> TransferChecks::menu);
+        FUNCTIONS.register(TESTS.get(7), () -> TransferChecks::fuel);
     }
 
     public VerificationChecks(IEventBus bus) {
