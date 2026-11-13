@@ -18,7 +18,7 @@ public final class RegistrationContext {
         Identifier id=java.util.Objects.requireNonNull(CURRENT.get(),"Item constructed outside registration");
         var properties=new Item.Properties().setId(ResourceKey.create(Registries.ITEM,id));
         // These items inherited vanilla wooden-item fuel times from their tags before fuel components.
-        var fuel=switch(id.path()){
+        var fuel=switch(id.getPath()){
             case "honeyed_planks","honeyed_stairs","honeyed_fence","honeyed_fence_gate","honeyed_pressure_plate","honeyed_trapdoor" -> net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders.COOKING_TIME_WOOD_BLOCKS;
             case "honeyed_slab" -> net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders.COOKING_TIME_WOOD_SLABS;
             case "honeyed_button" -> net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders.COOKING_TIME_WOOD_ITEMS_EXTRA_SMALL;
