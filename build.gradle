@@ -21,6 +21,13 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 sourceSets.main.resources.srcDir 'src/generated/resources'
 sourceSets.main.resources.srcDir "src/targets/${mcTarget}/resources"
 sourceSets.main.java.srcDir "src/targets/${mcTarget}/java"
+// Target-local Java files replace only their corresponding shared physical source files.
+def sharedJavaPath = file('src/main/java').canonicalFile.toPath()
+def targetJavaPath = file("src/targets/${mcTarget}/java").canonicalFile.toPath()
+sourceSets.main.java.exclude { entry ->
+    def sourcePath = entry.file.canonicalFile.toPath()
+    sourcePath.startsWith(sharedJavaPath) && java.nio.file.Files.isRegularFile(targetJavaPath.resolve(sharedJavaPath.relativize(sourcePath)))
+}
 sourceSets.main.resources.exclude '**/.cache/**'
 // EMI integration is kept as source but not compiled: no EMI release exists for these targets.
 sourceSets.main.java.exclude 'com/accbdd/complicated_bees/compat/emi/**'
