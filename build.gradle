@@ -67,6 +67,9 @@ tasks.withType(JavaCompile).configureEach {
 tasks.named('processResources') {
     // A file under src/targets/<minecraft>/resources replaces the shared file at the same path.
     eachFile { entry ->
+        if (mcTarget == '26.3' && entry.path.startsWith('data/complicated_bees/worldgen/configured_feature/')) {
+            entry.exclude(); return
+        }
         def overlay = file("src/targets/${mcTarget}/resources/${entry.path}")
         if (overlay.isFile() && entry.file.canonicalFile != overlay.canonicalFile) entry.exclude()
     }

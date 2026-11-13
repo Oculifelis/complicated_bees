@@ -40,11 +40,6 @@ public class CentrifugeBlock extends com.accbdd.complicated_bees.port.PortEntity
     }
 
     @Override
-    protected MapCodec<? extends com.accbdd.complicated_bees.port.PortEntityBlock> codec() {
-        return null;
-    }
-
-    @Override
     public @NotNull RenderShape getRenderShape(BlockState state) {
         return RenderShape.MODEL;
     }

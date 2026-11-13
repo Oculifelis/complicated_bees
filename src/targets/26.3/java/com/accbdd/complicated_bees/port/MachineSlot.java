@@ -14,11 +14,12 @@ public class MachineSlot extends StackCopySlot {
         writable = mutable;
     }
     @Override protected ItemStack getStackCopy() { return inventory.getStackInSlot(getSlotIndex()).copy(); }
-    @Override protected void setStackCopy(ItemStack stack) { writable.setStackInSlot(getSlotIndex(), stack); }
+    @Override protected void setStackCopy(ItemStack stack) { writable.setStackInSlot(getSlotIndex(), stack); onContentsChanged(); }
     @Override public boolean mayPlace(ItemStack stack) { return inventory.isItemValid(getSlotIndex(), stack); }
     @Override public boolean mayPickup(Player player) { return !inventory.extractItem(getSlotIndex(), 1, true).isEmpty(); }
     @Override public int getMaxStackSize() { return inventory.getSlotLimit(getSlotIndex()); }
     @Override public int getMaxStackSize(ItemStack stack) { return Math.min(getMaxStackSize(), stack.getMaxStackSize()); }
     @Override public void onQuickCraft(ItemStack oldStack, ItemStack newStack) {}
+    protected void onContentsChanged() {}
     public ItemAccess getItemHandler() { return inventory; }
 }

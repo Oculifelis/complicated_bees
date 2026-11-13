@@ -136,8 +136,8 @@ public class ComplicatedBees {
         NeoForge.EVENT_BUS.register(this);
         NeoForge.EVENT_BUS.addListener(ComplicatedBeesEvents::onItemPickup);
 
-        modContainer.registerConfig(ModConfig.Type.COMMON, CommonConfig.CONFIG_SPEC);
-        modContainer.registerConfig(ModConfig.Type.SERVER, ServerConfig.CONFIG_SPEC);
+        modContainer.registerConfig(ModConfig.Type.LOCAL, CommonConfig.CONFIG_SPEC);
+        modContainer.registerConfig(ModConfig.Type.SYNCED, ServerConfig.CONFIG_SPEC);
 
         CREATIVE_MODE_TABS.register(modEventBus);
     }
@@ -188,19 +188,19 @@ public class ComplicatedBees {
     }
 
     public void registerDatapackRegistries(NewDatapackRegistryEvent event) {
-        event.dataPackRegistry(
+        event.worldRegistry(
                 SpeciesRegistration.SPECIES_REGISTRY_KEY,
                 Species.CODEC,
                 Species.CODEC
         );
 
-        event.dataPackRegistry(
+        event.worldRegistry(
                 CombRegistration.COMB_REGISTRY_KEY,
                 Comb.CODEC,
                 Comb.CODEC
         );
 
-        event.dataPackRegistry(
+        event.worldRegistry(
                 FlowerRegistration.FLOWER_REGISTRY_KEY,
                 FlowerRegistration.CODEC,
                 FlowerRegistration.CODEC

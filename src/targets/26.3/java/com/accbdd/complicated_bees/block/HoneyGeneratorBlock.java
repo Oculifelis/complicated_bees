@@ -35,7 +35,6 @@ import org.jetbrains.annotations.Nullable;
 
 public class HoneyGeneratorBlock extends com.accbdd.complicated_bees.port.PortEntityBlock {
 
-    private static final MapCodec<HoneyGeneratorBlock> CODEC = simpleCodec(props -> new HoneyGeneratorBlock());
 
     public static final String SCREEN_GENERATOR = "gui.complicated_bees.honey_generator";
 
@@ -44,11 +43,6 @@ public class HoneyGeneratorBlock extends com.accbdd.complicated_bees.port.PortEn
                 .strength(3.5F)
                 .requiresCorrectToolForDrops()
                 .sound(SoundType.METAL));
-    }
-
-    @Override
-    protected MapCodec<? extends com.accbdd.complicated_bees.port.PortEntityBlock> codec() {
-        return CODEC;
     }
 
     @Nullable
