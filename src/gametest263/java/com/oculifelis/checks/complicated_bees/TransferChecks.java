@@ -1,0 +1,97 @@
+package com.oculifelis.checks.complicated_bees;
+
+import com.accbdd.complicated_bees.block.entity.AdaptedItemHandler;
+import com.accbdd.complicated_bees.block.entity.CombinedEnergyStorage;
+import com.accbdd.complicated_bees.block.entity.FurnaceGeneratorBlockEntity;
+import com.accbdd.complicated_bees.port.*;
+import com.accbdd.complicated_bees.registry.BlocksRegistration;
+import com.accbdd.complicated_bees.registry.ItemsRegistration;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.transfer.item.ItemResource;
+import net.neoforged.neoforge.transfer.transaction.Transaction;
+
+/** Native transaction boundaries, persistence and menu conservation for the port. */
+public final class TransferChecks {
+    private TransferChecks() {}
+    public static void items(GameTestHelper h) {
+        var first=new ItemStackHandler(1);var second=new ItemStackHandler(1);
+        first.setStackInSlot(0,new ItemStack(Items.STONE,8));
+        var view=PortCapabilities.toNativeItems(new CombinedItems(first,second));
+        try(var tx=Transaction.openRoot()){
+            h.assertTrue(view.extract(0,ItemResource.of(Items.STONE),3,tx)==3,"native extraction");
+            h.assertTrue(view.insert(1,ItemResource.of(Items.DIAMOND),5,tx)==5,"native insertion");
+        }
+        h.assertTrue(first.getStackInSlot(0).getCount()==8&&second.getStackInSlot(0).isEmpty(),"abort restores every inventory");
+        try(var tx=Transaction.openRoot()){
+            view.extract(0,ItemResource.of(Items.STONE),3,tx);view.insert(1,ItemResource.of(Items.DIAMOND),5,tx);tx.commit();
+        }
+        h.assertTrue(first.getStackInSlot(0).getCount()==5&&second.getStackInSlot(0).getCount()==5,"commit moves exactly once");
+        h.succeed();
+    }
+    public static void filters(GameTestHelper h) {
+        var contents=new ItemStackHandler(1){@Override public int getSlotLimit(int slot){return 1;}};
+        var output=new AdaptedItemHandler(contents){
+            @Override public ItemStack insertItem(int slot,ItemStack stack,boolean simulate){return stack;}
+            @Override public boolean isItemValid(int slot,ItemStack stack){return false;}
+        };
+        var blocked=PortCapabilities.toNativeItems(output);
+        try(var tx=Transaction.openRoot()){
+            h.assertTrue(blocked.insert(0,ItemResource.of(Items.STONE),5,tx)==0,"output filter blocks native insertion");tx.commit();
+        }
+        var nativeView=PortCapabilities.toNativeItems(contents);var synchronous=ItemAccess.of(nativeView);
+        try(var parent=Transaction.openRoot()){
+            h.assertTrue(synchronous.insertItem(0,new ItemStack(Items.STONE,5),false).getCount()==4,"nested view keeps slot limit");
+        }
+        h.assertTrue(contents.getStackInSlot(0).isEmpty(),"parent abort rolls back committed child");
+        synchronous.insertItem(0,new ItemStack(Items.STONE,5),true);
+        h.assertTrue(contents.getStackInSlot(0).isEmpty(),"simulation leaves storage unchanged");
+        h.succeed();
+    }
+    public static void persistence(GameTestHelper h) {
+        var contents=new ItemStackHandler(2);var named=new ItemStack(Items.DIAMOND,7);
+        named.set(DataComponents.CUSTOM_NAME,Component.literal("Kept name"));contents.setStackInSlot(1,named);
+        var tag=contents.serializeNBT(h.getLevel().registryAccess());
+        h.assertTrue(tag.contains("Items")&&tag.contains("Size"),"existing inventory save keys retained");
+        var restored=new ItemStackHandler(1);restored.deserializeNBT(h.getLevel().registryAccess(),tag);
+        h.assertTrue(restored.getSlots()==2&&restored.getStackInSlot(0).isEmpty(),"saved size and empty slots retained");
+        h.assertTrue(restored.getStackInSlot(1).getCount()==7&&ItemStack.isSameItemSameComponents(restored.getStackInSlot(1),named),"count and components retained");
+        h.succeed();
+    }
+    public static void energy(GameTestHelper h) {
+        var first=new EnergyStorage(100,20,10,30);var second=new EnergyStorage(100,15,12,20);
+        var view=PortCapabilities.toNativeEnergy(new CombinedEnergyStorage(first,second));
+        try(var tx=Transaction.openRoot()){
+            h.assertTrue(view.insert(50,tx)==35,"combined receive limits retained");
+        }
+        h.assertTrue(first.getEnergyStored()==30&&second.getEnergyStored()==20,"energy abort restores all cells");
+        try(var tx=Transaction.openRoot()){
+            h.assertTrue(view.extract(50,tx)==22,"combined extract limits retained");tx.commit();
+        }
+        h.assertTrue(first.getEnergyStored()==20&&second.getEnergyStored()==8,"energy committed once");
+        var tag=first.serializeNBT(h.getLevel().registryAccess());var restored=new EnergyStorage(100);restored.deserializeNBT(h.getLevel().registryAccess(),tag);
+        h.assertTrue(restored.getEnergyStored()==20,"integer energy save retained");h.succeed();
+    }
+    public static void menu(GameTestHelper h) {
+        var contents=new ItemStackHandler(1);var slot=new MachineSlot(contents,0,0,0);
+        slot.set(new ItemStack(Items.STONE,9));var held=slot.getItem();held.shrink(4);slot.setChanged();
+        h.assertTrue(contents.getStackInSlot(0).getCount()==5,"native copied slot writes the remaining count through");
+        h.succeed();
+    }
+    public static void fuel(GameTestHelper h) {
+        BlockPos rel=new BlockPos(2,1,2);h.setBlock(rel,BlocksRegistration.FURNACE_GENERATOR.get());
+        var block=h.getLevel().getBlockEntity(h.absolutePos(rel));
+        h.assertTrue(block instanceof FurnaceGeneratorBlockEntity,"real furnace generator exists");
+        var generator=(FurnaceGeneratorBlockEntity)block;
+        h.assertTrue(generator.getBurnTime(new ItemStack(Items.COAL))==1600,"coal retains burn time");
+        h.assertTrue(generator.getBurnTime(new ItemStack(ItemsRegistration.HONEYED_PLANKS.get()))==generator.getBurnTime(new ItemStack(Items.OAK_PLANKS)),"tag-derived plank fuel retained");
+        h.assertTrue(generator.getBurnTime(new ItemStack(ItemsRegistration.HONEYED_SLAB.get()))==generator.getBurnTime(new ItemStack(Items.OAK_SLAB)),"tag-derived slab fuel retained");
+        h.assertTrue(generator.getBurnTime(new ItemStack(ItemsRegistration.HONEYED_SIGN.get()))==generator.getBurnTime(new ItemStack(Items.OAK_SIGN)),"tag-derived sign fuel retained");
+        h.assertTrue(NativeFuel.remainder(new ItemStack(Items.COAL)).isEmpty(),"ordinary fuel has no null remainder failure");
+        h.succeed();
+    }
+}

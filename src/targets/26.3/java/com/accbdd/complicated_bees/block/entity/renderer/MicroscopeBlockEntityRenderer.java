@@ -33,25 +33,25 @@ public class MicroscopeBlockEntityRenderer implements BlockEntityRenderer<Micros
             case EAST -> {
                 poseStack.translate(0.66f, 0.27f, 0.5f);
                 poseStack.scale(0.15f, 0.15f, 0.15f);
-                poseStack.rotateQuaternion(Axis.XP.rotationDegrees(270));
-                poseStack.rotateQuaternion(Axis.ZP.rotationDegrees(90));
+                poseStack.rotate(Axis.XP.rotationDegrees(270));
+                poseStack.rotate(Axis.ZP.rotationDegrees(90));
             }
             case WEST -> {
                 poseStack.translate(0.34f, 0.27f, 0.5f);
                 poseStack.scale(0.15f, 0.15f, 0.15f);
-                poseStack.rotateQuaternion(Axis.XP.rotationDegrees(270));
-                poseStack.rotateQuaternion(Axis.ZP.rotationDegrees(270));
+                poseStack.rotate(Axis.XP.rotationDegrees(270));
+                poseStack.rotate(Axis.ZP.rotationDegrees(270));
             }
             case NORTH -> {
                 poseStack.translate(0.5f, 0.27f, 0.34f);
                 poseStack.scale(0.15f, 0.15f, 0.15f);
-                poseStack.rotateQuaternion(Axis.XP.rotationDegrees(270));
-                poseStack.rotateQuaternion(Axis.ZP.rotationDegrees(180));
+                poseStack.rotate(Axis.XP.rotationDegrees(270));
+                poseStack.rotate(Axis.ZP.rotationDegrees(180));
             }
             case SOUTH -> {
                 poseStack.translate(0.5f, 0.27f, 0.66f);
                 poseStack.scale(0.15f, 0.15f, 0.15f);
-                poseStack.rotateQuaternion(Axis.XP.rotationDegrees(270));
+                poseStack.rotate(Axis.XP.rotationDegrees(270));
             }
         }
 
