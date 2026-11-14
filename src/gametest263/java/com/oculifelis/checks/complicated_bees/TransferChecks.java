@@ -119,4 +119,13 @@ public final class TransferChecks {
         h.assertTrue(com.accbdd.complicated_bees.port.PortData.blockTag(preserved.getFirst()).getStringOr("species","").equals("complicated_bees:plains"),"silk touch retains nest species");
         h.succeed();
     }
+    public static void compost(GameTestHelper h) {
+        var level=h.getLevel();var pos=h.absolutePos(new BlockPos(2,1,2));
+        for(var item:java.util.List.of(ItemsRegistration.PRINCESS.get(),ItemsRegistration.QUEEN.get(),ItemsRegistration.DRONE.get())){
+            var state=net.minecraft.world.level.block.Blocks.COMPOSTER.defaultBlockState();level.setBlockAndUpdate(pos,state);
+            var stack=new ItemStack(item,2);var result=net.minecraft.world.level.block.ComposterBlock.insertItem(null,state,level,stack,pos);
+            h.assertTrue(result.getValue(net.minecraft.world.level.block.ComposterBlock.LEVEL)==1&&stack.getCount()==1,"bee composting adds exactly one layer and consumes one item");
+        }
+        h.succeed();
+    }
 }
