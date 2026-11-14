@@ -8,10 +8,7 @@
   "type": "biomesoplenty:magic_tree",
   "config": {
     "alt_foliage_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     },
     "decorators": [
       {
@@ -21,44 +18,29 @@
       }
     ],
     "foliage_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomesoplenty:magic_leaves",
-        "properties": {
-          "distance": "7",
-          "persistent": "false",
-          "waterlogged": "false"
-        }
+      "id": "biomesoplenty:magic_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
       }
     },
     "hanging_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     },
     "max_height": 12,
     "min_height": 5,
     "trunk_fruit_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     },
     "trunk_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomesoplenty:magic_log",
-        "properties": {
-          "axis": "y"
-        }
+      "id": "biomesoplenty:magic_log",
+      "properties": {
+        "axis": "y"
       }
     },
     "vine_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     }
   }
 }

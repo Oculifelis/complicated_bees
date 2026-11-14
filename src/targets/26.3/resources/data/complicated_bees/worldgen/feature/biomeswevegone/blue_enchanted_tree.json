@@ -32,14 +32,11 @@
       "min_inclusive": 1
     },
     "leaves_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomeswevegone:blue_enchanted_leaves",
-        "properties": {
-          "distance": "7",
-          "persistent": "false",
-          "waterlogged": "false"
-        }
+      "id": "biomeswevegone:blue_enchanted_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
       }
     },
     "leaves_target": [

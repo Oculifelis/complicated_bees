@@ -46,26 +46,20 @@
       "min_inclusive": 5
     },
     "leaves_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomeswevegone:mahogany_leaves",
-        "properties": {
-          "distance": "7",
-          "persistent": "false",
-          "waterlogged": "false"
-        }
+      "id": "biomeswevegone:mahogany_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
       }
     },
     "leaves_target": [
       "minecraft:oak_leaves"
     ],
     "log_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomeswevegone:mahogany_log",
-        "properties": {
-          "axis": "y"
-        }
+      "id": "biomeswevegone:mahogany_log",
+      "properties": {
+        "axis": "y"
       }
     },
     "log_target": [
