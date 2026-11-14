@@ -32,7 +32,7 @@ public final class VerificationChecks {
     private static final DeferredRegister<Consumer<GameTestHelper>> FUNCTIONS = DeferredRegister.create(Registries.TEST_FUNCTION, ID);
     private static final List<String> TESTS = List.of("registered_items_have_names_and_models", "recipe_resources_load",
             "native_item_transactions", "native_filters_and_nested_views", "inventory_persistence", "native_energy_transactions",
-            "menu_slot_write_through", "native_generator_fuels", "native_slab_drops", "native_nest_generation_and_drops", "native_bee_composting");
+            "menu_slot_write_through", "native_generator_fuels", "native_slab_drops", "native_nest_generation_and_drops", "native_bee_composting", "native_charged_cell_drops");
     static {
         FUNCTIONS.register(TESTS.get(0), () -> VerificationChecks::items);
         FUNCTIONS.register(TESTS.get(1), () -> VerificationChecks::recipes);
@@ -45,6 +45,7 @@ public final class VerificationChecks {
         FUNCTIONS.register(TESTS.get(8), () -> TransferChecks::drops);
         FUNCTIONS.register(TESTS.get(9), () -> TransferChecks::nest);
         FUNCTIONS.register(TESTS.get(10), () -> TransferChecks::compost);
+        FUNCTIONS.register(TESTS.get(11), () -> TransferChecks::cells);
     }
 
     public VerificationChecks(IEventBus bus) {
