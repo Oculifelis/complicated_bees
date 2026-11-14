@@ -34,8 +34,8 @@
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomeswevegone:ebony_leaves",
-        "Properties": {
+        "id": "biomeswevegone:ebony_leaves",
+        "properties": {
           "distance": "7",
           "persistent": "false",
           "waterlogged": "false"
@@ -48,8 +48,8 @@
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomeswevegone:ebony_log",
-        "Properties": {
+        "id": "biomeswevegone:ebony_log",
+        "properties": {
           "axis": "y"
         }
       }

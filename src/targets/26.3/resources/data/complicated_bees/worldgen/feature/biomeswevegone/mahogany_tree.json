@@ -32,7 +32,7 @@
       },
       {
         "type": "ohthetreesyoullgrow:trunk_vine",
-        "probability": 1.0,
+        "probability": 1,
         "vine_block": "minecraft:vine"
       },
       {
@@ -48,8 +48,8 @@
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomeswevegone:mahogany_leaves",
-        "Properties": {
+        "id": "biomeswevegone:mahogany_leaves",
+        "properties": {
           "distance": "7",
           "persistent": "false",
           "waterlogged": "false"
@@ -62,8 +62,8 @@
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomeswevegone:mahogany_log",
-        "Properties": {
+        "id": "biomeswevegone:mahogany_log",
+        "properties": {
           "axis": "y"
         }
       }
