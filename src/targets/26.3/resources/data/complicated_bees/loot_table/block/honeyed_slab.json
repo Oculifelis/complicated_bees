@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "complicated_bees:honeyed_slab",
+                "state": {
+                  "type": "double"
+                }
+              },
+              "count": 2,
+              "type": "minecraft:set_count"
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "complicated_bees:honeyed_slab"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "complicated_bees:blocks/honeyed_slab"
+}

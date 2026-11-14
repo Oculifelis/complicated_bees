@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "complicated_bees:honeyed_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "complicated_bees:honeyed_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "complicated_bees:blocks/honeyed_door"
+}
