@@ -19,6 +19,8 @@ public final class RegistrationContext {
         var properties=new Item.Properties().setId(ResourceKey.create(Registries.ITEM,id));
         // Block items keep the description key supplied by their block on older targets.
         if(net.minecraft.core.registries.BuiltInRegistries.BLOCK.containsKey(id))properties.useBlockDescriptionPrefix();
+        // Preserve the three members of the bundled bee composting tag at one layer per item.
+        if(id.getNamespace().equals("complicated_bees")&&java.util.Set.of("princess","queen","drone").contains(id.getPath()))properties.compostable(net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE);
         // These items inherited vanilla wooden-item fuel times from their tags before fuel components.
         var fuel=switch(id.getPath()){
             case "honeyed_planks","honeyed_stairs","honeyed_fence","honeyed_fence_gate","honeyed_pressure_plate","honeyed_trapdoor" -> net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders.COOKING_TIME_WOOD_BLOCKS;
