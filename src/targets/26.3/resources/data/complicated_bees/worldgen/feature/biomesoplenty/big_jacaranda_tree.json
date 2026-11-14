@@ -10,7 +10,7 @@
     "alt_foliage_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:air"
+        "id": "minecraft:air"
       }
     },
     "decorators": [
@@ -20,13 +20,13 @@
         "species": "complicated_bees:forest"
       }
     ],
-    "foliage_density": 1.0,
+    "foliage_density": 1,
     "foliage_height": 5,
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomesoplenty:jacaranda_leaves",
-        "Properties": {
+        "id": "biomesoplenty:jacaranda_leaves",
+        "properties": {
           "distance": "7",
           "persistent": "false",
           "waterlogged": "false"
@@ -36,8 +36,8 @@
     "hanging_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomesoplenty:jacaranda_leaves",
-        "Properties": {
+        "id": "biomesoplenty:jacaranda_leaves",
+        "properties": {
           "distance": "7",
           "persistent": "false",
           "waterlogged": "false"
@@ -49,14 +49,14 @@
     "trunk_fruit_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:air"
+        "id": "minecraft:air"
       }
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomesoplenty:jacaranda_log",
-        "Properties": {
+        "id": "biomesoplenty:jacaranda_log",
+        "properties": {
           "axis": "y"
         }
       }
@@ -65,7 +65,7 @@
     "vine_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:air"
+        "id": "minecraft:air"
       }
     }
   }

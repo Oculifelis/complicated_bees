@@ -10,7 +10,7 @@
     "alt_foliage_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:air"
+        "id": "minecraft:air"
       }
     },
     "decorators": [
@@ -23,8 +23,8 @@
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomesoplenty:willow_leaves",
-        "Properties": {
+        "id": "biomesoplenty:willow_leaves",
+        "properties": {
           "distance": "7",
           "mossy": "false",
           "persistent": "false",
@@ -35,7 +35,7 @@
     "hanging_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:air"
+        "id": "minecraft:air"
       }
     },
     "max_height": 15,
@@ -43,14 +43,14 @@
     "trunk_fruit_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:air"
+        "id": "minecraft:air"
       }
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomesoplenty:willow_log",
-        "Properties": {
+        "id": "biomesoplenty:willow_log",
+        "properties": {
           "axis": "y"
         }
       }
@@ -59,8 +59,8 @@
     "vine_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "biomesoplenty:willow_vine",
-        "Properties": {
+        "id": "biomesoplenty:willow_vine",
+        "properties": {
           "east": "false",
           "north": "false",
           "south": "false",
