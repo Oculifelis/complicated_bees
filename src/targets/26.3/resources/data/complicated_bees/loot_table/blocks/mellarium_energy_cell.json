@@ -8,15 +8,10 @@
           "type": "minecraft:item",
           "modifier": [
             {
-              "type": "minecraft:copy_custom_data",
-              "ops": [
-                {
-                  "op": "replace",
-                  "source": "energy",
-                  "target": "BlockEntityTag.energy"
-                }
-              ],
-              "source": "block_entity"
+              "type": "complicated_bees:copy_machine_data",
+              "fields": [
+                "energy"
+              ]
             }
           ],
           "name": "complicated_bees:mellarium_energy_cell"

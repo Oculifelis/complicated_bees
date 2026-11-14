@@ -53,6 +53,8 @@ public class EsotericRegistration {
     public static final Supplier<SimpleParticleType> BEE_PARTICLE = PARTICLE_TYPE.register("bee",
             () -> new SimpleParticleType(true));
 
+    public static final Supplier<MapCodec<com.accbdd.complicated_bees.loot.CopyMachineDataFunction>> COPY_MACHINE_DATA = LOOT_ITEM_FUNCTION_REGISTER.register("copy_machine_data", () -> com.accbdd.complicated_bees.loot.CopyMachineDataFunction.CODEC);
+
     public static final Supplier<MapCodec<InheritHiveSpeciesFunction>> INHERIT_HIVE = LOOT_ITEM_FUNCTION_REGISTER.register("inherit_hive_species",
             () -> InheritHiveSpeciesFunction.CODEC);
     public static final Supplier<MapCodec<InheritHiveCombFunction>> INHERIT_COMB = LOOT_ITEM_FUNCTION_REGISTER.register("inherit_hive_comb",

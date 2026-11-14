@@ -23,15 +23,10 @@
           "type": "minecraft:item",
           "modifier": [
             {
-              "type": "minecraft:copy_custom_data",
-              "ops": [
-                {
-                  "op": "replace",
-                  "source": "species",
-                  "target": "BlockEntityTag.species"
-                }
-              ],
-              "source": "block_entity"
+              "type": "complicated_bees:copy_machine_data",
+              "fields": [
+                "species"
+              ]
             }
           ],
           "name": "complicated_bees:bee_nest"

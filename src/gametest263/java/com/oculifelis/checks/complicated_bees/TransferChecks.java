@@ -128,4 +128,16 @@ public final class TransferChecks {
         }
         h.succeed();
     }
+    public static void cells(GameTestHelper h) {
+        var level=h.getLevel();var pos=h.absolutePos(new BlockPos(2,1,2));
+        for(var block:java.util.List.of(BlocksRegistration.MELLARIUM_ENERGY_CELL.get(),BlocksRegistration.GYROFUGE_ENERGY_CELL.get())){
+            level.setBlockAndUpdate(pos,block.defaultBlockState());var entity=level.getBlockEntity(pos);
+            var energy=entity instanceof com.accbdd.complicated_bees.block.entity.mellarium.MellariumEnergyCellBlockEntity m?m.getEnergy():((com.accbdd.complicated_bees.block.entity.gyrofuge.GyrofugeEnergyCellBlockEntity)entity).getEnergy();
+            energy.restoreStored(1234);
+            var drops=net.minecraft.world.level.block.Block.getDrops(level.getBlockState(pos),level,pos,entity);
+            h.assertTrue(drops.size()==1&&drops.getFirst().is(block.asItem()),"charged cell drops its item");
+            h.assertTrue(PortData.blockTag(drops.getFirst()).getIntOr("energy",-1)==1234,"charged cell retains stored energy in typed block data");
+        }
+        h.succeed();
+    }
 }
