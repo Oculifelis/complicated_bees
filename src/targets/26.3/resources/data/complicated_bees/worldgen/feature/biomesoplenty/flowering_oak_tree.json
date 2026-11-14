@@ -8,14 +8,11 @@
   "type": "biomesoplenty:basic_tree",
   "config": {
     "alt_foliage_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomesoplenty:flowering_oak_leaves",
-        "properties": {
-          "distance": "7",
-          "persistent": "false",
-          "waterlogged": "false"
-        }
+      "id": "biomesoplenty:flowering_oak_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
       }
     },
     "decorators": [
@@ -26,22 +23,16 @@
       }
     ],
     "foliage_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:oak_leaves",
-        "properties": {
-          "distance": "7",
-          "persistent": "false",
-          "waterlogged": "false"
-        }
+      "id": "minecraft:oak_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
       }
     },
     "hanging_chance": 0,
     "hanging_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     },
     "leaf_layers": 4,
     "leaves_layer_height": 2,
@@ -50,25 +41,16 @@
     "max_leaves_radius": 1,
     "min_height": 4,
     "trunk_fruit_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     },
     "trunk_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:oak_log",
-        "properties": {
-          "axis": "y"
-        }
+      "id": "minecraft:oak_log",
+      "properties": {
+        "axis": "y"
       }
     },
     "vine_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     }
   }
 }

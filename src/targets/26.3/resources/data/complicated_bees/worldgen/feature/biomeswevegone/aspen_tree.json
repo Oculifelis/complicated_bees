@@ -28,13 +28,10 @@
       {
         "type": "ohthetreesyoullgrow:attached_to_logs",
         "block_provider": {
-          "type": "minecraft:simple_state_provider",
-          "state": {
-            "id": "biomeswevegone:shelf_fungi",
-            "properties": {
-              "facing": "north",
-              "waterlogged": "false"
-            }
+          "id": "biomeswevegone:shelf_fungi",
+          "properties": {
+            "facing": "north",
+            "waterlogged": "false"
           }
         },
         "directions": [
@@ -55,26 +52,20 @@
       "min_inclusive": 7
     },
     "leaves_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomeswevegone:aspen_leaves",
-        "properties": {
-          "distance": "7",
-          "persistent": "false",
-          "waterlogged": "false"
-        }
+      "id": "biomeswevegone:aspen_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
       }
     },
     "leaves_target": [
       "minecraft:oak_leaves"
     ],
     "log_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomeswevegone:aspen_log",
-        "properties": {
-          "axis": "y"
-        }
+      "id": "biomeswevegone:aspen_log",
+      "properties": {
+        "axis": "y"
       }
     },
     "log_target": [

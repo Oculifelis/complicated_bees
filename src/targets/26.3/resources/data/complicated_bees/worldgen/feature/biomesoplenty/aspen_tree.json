@@ -8,10 +8,7 @@
   "type": "biomesoplenty:cypress_tree",
   "config": {
     "alt_foliage_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     },
     "decorators": [
       {
@@ -21,45 +18,30 @@
       }
     ],
     "foliage_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "biomesoplenty:yellow_maple_leaves",
-        "properties": {
-          "distance": "7",
-          "persistent": "false",
-          "waterlogged": "false"
-        }
+      "id": "biomesoplenty:yellow_maple_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
       }
     },
     "hanging_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     },
     "leaves_at_bottom": false,
     "max_height": 20,
     "min_height": 12,
     "trunk_fruit_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     },
     "trunk_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:birch_log",
-        "properties": {
-          "axis": "y"
-        }
+      "id": "minecraft:birch_log",
+      "properties": {
+        "axis": "y"
       }
     },
     "vine_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:air"
-      }
+      "id": "minecraft:air"
     }
   }
 }
