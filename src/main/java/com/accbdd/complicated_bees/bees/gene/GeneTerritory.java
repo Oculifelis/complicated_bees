@@ -32,6 +32,9 @@ public class GeneTerritory extends Gene<int[]> {
             return new GeneTerritory(tag.getIntArray(DATA).orElse(new int[]{1,1}), tag.getBooleanOr(DOMINANT, false));
         else if (tag.get(DATA) instanceof net.minecraft.nbt.ByteArrayTag)
             return new GeneTerritory(tag.getByteArray(DATA).orElse(new byte[]{1,1})[0], tag.getByteArray(DATA).orElse(new byte[]{1,1})[1], tag.getBooleanOr(DOMINANT, false));
+        else if (tag.get(DATA) instanceof net.minecraft.nbt.ListTag list && list.size() >= 2)
+            // Species JSON arrives as a list of number tags (JSON numbers convert to doubles), not an int array.
+            return new GeneTerritory(list.getIntOr(0, 4), list.getIntOr(1, 2), tag.getBooleanOr(DOMINANT, false));
         else return new GeneTerritory();
     }
 
