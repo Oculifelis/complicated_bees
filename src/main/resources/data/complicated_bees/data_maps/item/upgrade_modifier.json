@@ -1,0 +1,52 @@
+{
+  "values": {
+    "complicated_bees:basic_upgrade": {
+      "speed": 1.1,
+      "efficiency": 1.1,
+      "output": 1,
+      "processing": 0
+    },
+    "complicated_bees:waxed_upgrade": {
+      "speed": 1,
+      "efficiency": 1.25,
+      "output": 1,
+      "processing": 0
+    },
+    "complicated_bees:honeyed_upgrade": {
+      "speed": 1.25,
+      "efficiency": 1,
+      "output": 1,
+      "processing": 0
+    },
+    "complicated_bees:twisted_upgrade": {
+      "speed": 2,
+      "efficiency": 0.85,
+      "output": 1,
+      "processing": 0
+    },
+    "complicated_bees:silky_upgrade": {
+      "speed": 0.85,
+      "efficiency": 2,
+      "output": 1,
+      "processing": 0
+    },
+    "complicated_bees:royal_upgrade": {
+      "speed": 1.5,
+      "efficiency": 1.5,
+      "output": 1,
+      "processing": 0
+    },
+    "complicated_bees:endenic_upgrade": {
+      "speed": 0.5,
+      "efficiency": 4,
+      "output": 1,
+      "processing": 0
+    },
+    "complicated_bees:withered_upgrade": {
+      "speed": 4,
+      "efficiency": 0.5,
+      "output": 1,
+      "processing": 0
+    }
+  }
+}

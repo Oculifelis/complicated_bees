@@ -110,6 +110,7 @@ public class ComplicatedBees {
         modEventBus.addListener(this::registerRegistries);
         modEventBus.addListener(this::registerDatapackRegistries);
         modEventBus.addListener(this::registerCapabilities);
+        com.accbdd.complicated_bees.bees.ItemModifierMaps.init(modEventBus);
         modEventBus.addListener(PacketHandler::registerPayloadHandlers);
 
         if(FMLLoader.getCurrent().getDist().isClient()) {

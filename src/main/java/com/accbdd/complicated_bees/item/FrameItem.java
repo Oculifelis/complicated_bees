@@ -17,8 +17,11 @@ public class FrameItem extends DisableableItem {
         this.modifier = modifier;
     }
 
+    /** The datapack value from the frame_modifier data map, or the registered default. */
+    @SuppressWarnings("deprecation")
     public BeeHousingModifier getModifier() {
-        return modifier;
+        BeeHousingModifier data = builtInRegistryHolder().getData(com.accbdd.complicated_bees.bees.ItemModifierMaps.FRAME);
+        return data != null ? data : modifier;
     }
 
     /**
@@ -34,7 +37,7 @@ public class FrameItem extends DisableableItem {
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext context, net.minecraft.world.item.component.TooltipDisplay display, java.util.function.Consumer<Component> tooltipComponents, TooltipFlag tooltipFlag) {
         if (context.level() != null) {
-            modifier.getTooltipComponent().forEach(tooltipComponents);
+            getModifier().getTooltipComponent().forEach(tooltipComponents);
         }
     }
 }
