@@ -94,4 +94,29 @@ public final class TransferChecks {
         h.assertTrue(NativeFuel.remainder(new ItemStack(Items.COAL)).isEmpty(),"ordinary fuel has no null remainder failure");
         h.succeed();
     }
+    public static void drops(GameTestHelper h) {
+        var level=h.getLevel();var pos=h.absolutePos(new BlockPos(2,1,2));
+        var slab=BlocksRegistration.HONEYED_SLAB.get().defaultBlockState();
+        var single=net.minecraft.world.level.block.Block.getDrops(slab,level,pos,null);
+        var doubled=net.minecraft.world.level.block.Block.getDrops(slab.setValue(net.minecraft.world.level.block.SlabBlock.TYPE,net.minecraft.world.level.block.state.properties.SlabType.DOUBLE),level,pos,null);
+        h.assertTrue(single.size()==1&&single.getFirst().getCount()==1,"single slab drops one");
+        h.assertTrue(doubled.size()==1&&doubled.getFirst().getCount()==2,"double slab modifier retains count two");
+        h.succeed();
+    }
+    public static void nest(GameTestHelper h) {
+        var level=h.getLevel();var pos=h.absolutePos(new BlockPos(2,1,2));
+        var key=net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.FEATURE,net.minecraft.resources.Identifier.parse("complicated_bees:plains_bee_nest"));
+        var feature=level.registryAccess().lookupOrThrow(net.minecraft.core.registries.Registries.FEATURE).getValue(key);
+        h.assertTrue(feature!=null&&feature.place(level,level.getChunkSource().getGenerator(),level.getRandom(),pos),"decoded nest feature places");
+        var be=level.getBlockEntity(pos);
+        var species=com.accbdd.complicated_bees.registry.SpeciesRegistration.getFromIdentifier(net.minecraft.resources.Identifier.parse("complicated_bees:plains"));
+        h.assertTrue(be instanceof com.accbdd.complicated_bees.block.entity.BeeNestBlockEntity nest&&nest.getSpecies()==species,"native feature retains configured species");
+        var plain=net.minecraft.world.level.block.Block.getDrops(level.getBlockState(pos),level,pos,be,null,new ItemStack(Items.DIAMOND_PICKAXE));
+        h.assertTrue(plain.stream().noneMatch(s->s.is(ItemsRegistration.BEE_NEST.get()))&&plain.stream().anyMatch(s->s.is(ItemsRegistration.PRINCESS.get())),"ordinary nest drops bees");
+        var silk=new ItemStack(Items.DIAMOND_PICKAXE);silk.enchant(level.registryAccess().lookupOrThrow(net.minecraft.core.registries.Registries.ENCHANTMENT).getOrThrow(net.minecraft.world.item.enchantment.Enchantments.SILK_TOUCH),1);
+        var preserved=net.minecraft.world.level.block.Block.getDrops(level.getBlockState(pos),level,pos,be,null,silk);
+        h.assertTrue(preserved.size()==1&&preserved.getFirst().is(ItemsRegistration.BEE_NEST.get()),"silk touch returns one nest and no bees");
+        h.assertTrue(com.accbdd.complicated_bees.port.PortData.blockTag(preserved.getFirst()).getStringOr("species","").equals("complicated_bees:plains"),"silk touch retains nest species");
+        h.succeed();
+    }
 }
