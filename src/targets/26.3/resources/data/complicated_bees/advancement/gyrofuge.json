@@ -4,10 +4,10 @@
     "use_gyrofuge_side": {
       "conditions": {
         "location": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:location_check",
+              "type": "minecraft:location_check",
               "predicate": {
                 "block": {
                   "blocks": "#complicated_bees:multiblock/gyrofuge",
@@ -18,7 +18,7 @@
               }
             },
             {
-              "condition": "minecraft:match_tool",
+              "type": "minecraft:match_tool",
               "predicate": {}
             }
           ]
@@ -29,10 +29,10 @@
     "use_gyrofuge_top": {
       "conditions": {
         "location": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:location_check",
+              "type": "minecraft:location_check",
               "predicate": {
                 "block": {
                   "blocks": "#complicated_bees:multiblock/gyrofuge",
@@ -43,7 +43,7 @@
               }
             },
             {
-              "condition": "minecraft:match_tool",
+              "type": "minecraft:match_tool",
               "predicate": {}
             }
           ]
