@@ -1,0 +1,48 @@
+{
+  "values": {
+    "complicated_bees:frame": {
+      "productivity": 1.25
+    },
+    "complicated_bees:waxed_frame": {
+      "productivity": 1.5
+    },
+    "complicated_bees:honeyed_frame": {
+      "productivity": 1.75,
+      "lifespan": 0.9
+    },
+    "complicated_bees:twisting_frame": {
+      "productivity": 0.6,
+      "lifespan": 0.75,
+      "mutation": 1.25
+    },
+    "complicated_bees:soothing_frame": {
+      "productivity": 0.75,
+      "lifespan": 1.5,
+      "mutation": 0.8
+    },
+    "complicated_bees:cold_frame": {
+      "temperature": "down_1",
+      "lifespan": 0.6
+    },
+    "complicated_bees:hot_frame": {
+      "temperature": "up_1",
+      "lifespan": 0.6
+    },
+    "complicated_bees:dry_frame": {
+      "humidity": "down_1",
+      "lifespan": 0.8
+    },
+    "complicated_bees:wet_frame": {
+      "humidity": "up_1",
+      "lifespan": 0.8
+    },
+    "complicated_bees:deadly_frame": {
+      "lifespan": 0.1
+    },
+    "complicated_bees:restrictive_frame": {
+      "territory": 0.5,
+      "lifespan": 0.75,
+      "productivity": 0.75
+    }
+  }
+}

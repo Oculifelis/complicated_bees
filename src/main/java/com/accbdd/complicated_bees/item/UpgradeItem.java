@@ -19,26 +19,29 @@ public class UpgradeItem extends Item {
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext context, net.minecraft.world.item.component.TooltipDisplay display, java.util.function.Consumer<Component> tooltipComponents, TooltipFlag tooltipFlag) {
         super.appendHoverText(stack, context, display, tooltipComponents, tooltipFlag);
-        modifier.getTooltipComponents().forEach(tooltipComponents);
+        getModifier().().forEach(tooltipComponents);
     }
 
     public float getSpeedMod() {
-        return modifier.getSpeedMod();
+        return getModifier().();
     }
 
     public float getEfficiencyMod() {
-        return modifier.getEfficiencyMod();
+        return getModifier().();
     }
 
     public float getOutputMod() {
-        return modifier.getOutputMod();
+        return getModifier().();
     }
 
     public float getProcessingMod() {
-        return modifier.getProcessingMod();
+        return getModifier().();
     }
 
+    /** The datapack value from the upgrade_modifier data map, or the registered default. */
+    @SuppressWarnings("deprecation")
     public MachineModifier getModifier() {
-        return modifier;
+        MachineModifier data = builtInRegistryHolder().getData(com.accbdd.complicated_bees.bees.ItemModifierMaps.UPGRADE);
+        return data != null ? data : modifier;
     }
 }
