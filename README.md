@@ -40,7 +40,7 @@ Gradle 9.2.1 and ModDevGradle 2.0.148 are pinned. The jar appears in `build/<min
 
 ## Validation
 
-The port was checked with a dedicated-server fixture (130 assertions per target) and a connected-client run (7 assertions plus screenshots per target) covering both this mod and Genetic Industry together. That harness depends on both mods, so it lives in the Genetic Industry fork (`src/validation`). The reports and screenshots are copied here under `evidence/26.1.2` and `evidence/26.2`. See [PORT_STATUS.md](PORT_STATUS.md) for what was and was not verified; complete gameplay parity is not claimed.
+The port was checked with a dedicated-server fixture (130 assertions per target) and a connected-client run (7 assertions plus screenshots per target) covering both this mod and Genetic Industry together. That harness depends on both mods, so it lives in the Genetic Industry fork (`src/validation`). The reports and screenshots are copied here under `evidence/26.1.2` and `evidence/26.2`. Complete gameplay parity is not claimed.
 
 `tools/` holds the one-time migration scripts used to produce the port; see `tools/README.md`.
 
