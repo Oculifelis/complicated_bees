@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "biomesoplenty"
+    }
+  ],
+  "type": "biomesoplenty:big_tree",
+  "config": {
+    "alt_foliage_provider": {
+      "id": "minecraft:air"
+    },
+    "decorators": [
+      {
+        "type": "complicated_bees:bee_nest_decorator",
+        "probability": 1,
+        "species": "complicated_bees:forest"
+      }
+    ],
+    "foliage_density": 1,
+    "foliage_height": 5,
+    "foliage_provider": {
+      "id": "biomesoplenty:jacaranda_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
+      }
+    },
+    "hanging_provider": {
+      "id": "biomesoplenty:jacaranda_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
+      }
+    },
+    "max_height": 12,
+    "min_height": 5,
+    "trunk_fruit_provider": {
+      "id": "minecraft:air"
+    },
+    "trunk_provider": {
+      "id": "biomesoplenty:jacaranda_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    "trunk_width": 1,
+    "vine_provider": {
+      "id": "minecraft:air"
+    }
+  }
+}

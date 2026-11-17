@@ -1,0 +1,56 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "biomesoplenty"
+    }
+  ],
+  "type": "biomesoplenty:basic_tree",
+  "config": {
+    "alt_foliage_provider": {
+      "id": "biomesoplenty:flowering_oak_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
+      }
+    },
+    "decorators": [
+      {
+        "type": "complicated_bees:bee_nest_decorator",
+        "probability": 1,
+        "species": "complicated_bees:forest"
+      }
+    ],
+    "foliage_provider": {
+      "id": "minecraft:oak_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
+      }
+    },
+    "hanging_chance": 0,
+    "hanging_provider": {
+      "id": "minecraft:air"
+    },
+    "leaf_layers": 4,
+    "leaves_layer_height": 2,
+    "leaves_offset": 1,
+    "max_height": 7,
+    "max_leaves_radius": 1,
+    "min_height": 4,
+    "trunk_fruit_provider": {
+      "id": "minecraft:air"
+    },
+    "trunk_provider": {
+      "id": "minecraft:oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    "vine_provider": {
+      "id": "minecraft:air"
+    }
+  }
+}
