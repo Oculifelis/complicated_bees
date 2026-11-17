@@ -1,0 +1,89 @@
+package com.accbdd.complicated_bees.block.entity;
+
+import com.accbdd.complicated_bees.component.Bee;
+import com.accbdd.complicated_bees.datagen.ItemTagGenerator;
+import com.accbdd.complicated_bees.registry.BlockEntitiesRegistration;
+import com.accbdd.complicated_bees.registry.EsotericRegistration;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import com.accbdd.complicated_bees.port.ItemAccess;
+import com.accbdd.complicated_bees.port.ItemStackHandler;
+import org.jetbrains.annotations.NotNull;
+
+public class AutolyzerBlockEntity extends com.accbdd.complicated_bees.port.PortBlockEntity {
+    public static final String ITEMS_TAG = "items";
+    public static final int SLOT_COUNT = 2;
+    public static final int SLOT = 0;
+    private final ItemStackHandler items;
+    private final ItemAccess itemHandler;
+
+    public AutolyzerBlockEntity(BlockPos pPos, BlockState pBlockState) {
+        super(BlockEntitiesRegistration.AUTOLYZER_BLOCK_ENTITY.get(), pPos, pBlockState);
+        items = createItemHandler();
+        itemHandler = new AdaptedItemHandler(items) {
+            @Override
+            public @NotNull ItemStack extractItem(int slot, int amount, boolean simulate) {
+                if (slot == 1 && isBeeAnalyzed(getStackInSlot(1)))
+                    return super.extractItem(slot, amount, simulate);
+                else
+                    return ItemStack.EMPTY;
+            }
+        };
+    }
+
+    @Override
+    protected void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
+        super.saveAdditional(tag, registries);
+        tag.put(ITEMS_TAG, items.serializeNBT(registries));
+    }
+
+    @Override
+    public void loadAdditional(CompoundTag pTag, HolderLookup.Provider registries) {
+        super.loadAdditional(pTag, registries);
+        if (pTag.contains(ITEMS_TAG))
+            items.deserializeNBT(registries, pTag.getCompoundOrEmpty(ITEMS_TAG));
+    }
+
+    private ItemStackHandler createItemHandler() {
+        return new ItemStackHandler(2) {
+            @Override
+            protected void onContentsChanged(int slot) {
+                super.onContentsChanged(slot);
+                ItemStack bee = getStackInSlot(1);
+                if (!getStackInSlot(0).isEmpty()) {
+                    if (!bee.isEmpty()) {
+                        if (!isBeeAnalyzed(bee)) {
+                            bee.update(EsotericRegistration.BEE, Bee.DEFAULT, component -> component.withAnalyzed(true));
+                            getStackInSlot(0).shrink(1);
+                        }
+                    }
+                }
+            }
+
+            @Override
+            public boolean isItemValid(int slot, @NotNull ItemStack stack) {
+                if (slot == 0)
+                    return stack.is(ItemTagGenerator.ANALYZER_FUEL);
+                if (slot == 1)
+                    return stack.is(ItemTagGenerator.BEE);
+                return true;
+            }
+        };
+    }
+
+    public ItemAccess getItemHandler() {
+        return itemHandler;
+    }
+
+    public ItemStackHandler getItems() {
+        return items;
+    }
+
+    public boolean isBeeAnalyzed(ItemStack bee) {
+        return bee.is(ItemTagGenerator.BEE) && bee.getOrDefault(EsotericRegistration.BEE, Bee.DEFAULT).analyzed();
+    }
+}

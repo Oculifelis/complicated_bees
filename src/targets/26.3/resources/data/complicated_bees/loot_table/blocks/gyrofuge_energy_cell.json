@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "type": "complicated_bees:copy_machine_data",
+              "fields": [
+                "energy"
+              ]
+            }
+          ],
+          "name": "complicated_bees:gyrofuge_energy_cell"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "complicated_bees:blocks/gyrofuge_energy_cell"
+}

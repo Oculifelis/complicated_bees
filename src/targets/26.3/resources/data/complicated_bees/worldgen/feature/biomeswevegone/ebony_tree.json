@@ -1,0 +1,57 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "biomeswevegone"
+    }
+  ],
+  "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "biomeswevegone:features/trees/ebony/ebony_trunk1",
+    "can_grow_on_filter": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:dirt"
+    },
+    "can_leaves_place_filter": {
+      "type": "minecraft:replaceable"
+    },
+    "can_logs_place_filter": {
+      "type": "minecraft:replaceable"
+    },
+    "canopy_location": "biomeswevegone:features/trees/ebony/ebony_canopy1",
+    "decorators": [
+      {
+        "type": "complicated_bees:bee_nest_decorator",
+        "probability": 1,
+        "species": "complicated_bees:forest"
+      }
+    ],
+    "height": {
+      "type": "minecraft:biased_to_bottom",
+      "max_inclusive": 6,
+      "min_inclusive": 4
+    },
+    "leaves_provider": {
+      "id": "biomeswevegone:ebony_leaves",
+      "properties": {
+        "distance": "7",
+        "persistent": "false",
+        "waterlogged": "false"
+      }
+    },
+    "leaves_target": [
+      "minecraft:oak_leaves"
+    ],
+    "log_provider": {
+      "id": "biomeswevegone:ebony_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    "log_target": [
+      "minecraft:oak_log"
+    ],
+    "max_log_depth": 6,
+    "place_from_nbt": []
+  }
+}
