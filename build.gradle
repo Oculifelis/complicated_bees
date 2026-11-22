@@ -14,7 +14,7 @@ def jeiVersion = ['26.1.2':'29.47.0.111', '26.2':'30.42.0.237', '26.3':'31.17.0.
 def jadeVersion = ['26.1.2':'26.1.12+neoforge', '26.2':'26.2.10+neoforge', '26.3':'26.3.5+neoforge'][mcTarget]
 
 group = 'com.accbdd.complicated_bees'
-version = "3.6.2+${mcTarget}-port.7"
+version = "3.6.2+${mcTarget}-port.8"
 base.archivesName = 'complicated_bees-neoforge'
 layout.buildDirectory = file("build/${mcTarget}")
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
