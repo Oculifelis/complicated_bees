@@ -1,0 +1,42 @@
+{
+  "title": "Apiarist’s Field Guide",
+  "icon": "complicated_bees:scoop",
+  "chapters": [
+    {
+      "id": "bee_products",
+      "title": "Bee Products",
+      "order": 0,
+      "icon": "complicated_bees:comb"
+    },
+    {
+      "id": "frames",
+      "title": "Frames",
+      "order": 1,
+      "icon": "complicated_bees:frame"
+    },
+    {
+      "id": "genetics",
+      "title": "Genetics",
+      "order": 2,
+      "icon": "complicated_bees:analyzer"
+    },
+    {
+      "id": "machines",
+      "title": "Machines",
+      "order": 3,
+      "icon": "complicated_bees:apiary"
+    },
+    {
+      "id": "other",
+      "title": "Other Items",
+      "order": 4,
+      "icon": "complicated_bees:apiarist_helmet"
+    },
+    {
+      "id": "started",
+      "title": "Getting Started",
+      "order": 5,
+      "icon": "complicated_bees:queen"
+    }
+  ]
+}

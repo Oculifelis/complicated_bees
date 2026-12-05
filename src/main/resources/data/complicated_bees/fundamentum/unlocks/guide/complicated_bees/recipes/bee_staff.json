@@ -1,0 +1,9 @@
+{
+  "hidden": true,
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "complicated_bees:recipe/combat/bee_staff"
+    }
+  ]
+}

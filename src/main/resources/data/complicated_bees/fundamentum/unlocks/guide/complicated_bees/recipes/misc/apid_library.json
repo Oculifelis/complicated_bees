@@ -1,0 +1,9 @@
+{
+  "hidden": true,
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "complicated_bees:recipe/misc/apid_library"
+    }
+  ]
+}

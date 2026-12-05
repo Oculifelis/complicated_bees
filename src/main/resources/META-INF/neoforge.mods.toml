@@ -22,3 +22,10 @@ type="required"
 versionRange="[${minecraft_version}]"
 ordering="NONE"
 side="BOTH"
+
+[[dependencies.complicated_bees]]
+modId="fundamentum"
+type="required"
+versionRange="[2.0.0,)"
+ordering="AFTER"
+side="BOTH"

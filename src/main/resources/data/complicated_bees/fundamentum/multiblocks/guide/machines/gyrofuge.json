@@ -1,0 +1,25 @@
+{
+  "layers": [
+    [
+      "###",
+      "#0#",
+      "###"
+    ],
+    [
+      "###",
+      "#B#",
+      "###"
+    ],
+    [
+      "BBB",
+      "BBB",
+      "BBB"
+    ]
+  ],
+  "key": {
+    "B": "complicated_bees:gyrofuge_base",
+    "#": "#complicated_bees:multiblock/gyrofuge",
+    "0": "#complicated_bees:multiblock/gyrofuge"
+  },
+  "controller": "0"
+}

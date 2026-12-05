@@ -1,0 +1,25 @@
+{
+  "layers": [
+    [
+      "###",
+      "#0#",
+      "###"
+    ],
+    [
+      "###",
+      "#B#",
+      "###"
+    ],
+    [
+      "BBB",
+      "BBB",
+      "BBB"
+    ]
+  ],
+  "key": {
+    "B": "complicated_bees:mellarium_base",
+    "#": "#complicated_bees:multiblock/mellarium",
+    "0": "#complicated_bees:multiblock/mellarium"
+  },
+  "controller": "0"
+}

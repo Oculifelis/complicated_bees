@@ -1,5 +1,7 @@
 # Complicated Bees: unofficial NeoForge 26.x port
 
+Use the Fundamentum guide key (G by default) to open this mod’s illustrated guide. Look up a covered item by pressing the same key over it in an inventory. The Patchouli edition is optional.
+
 This branch (`port/26.x`) ports ACCBDD's [Complicated Bees](https://github.com/ACCBDD/complicated_bees) 3.6.2 to Minecraft Java **26.1.2** and **26.2** on NeoForge. It is not an official upstream release. The original mod's README is kept as [README-upstream.md](README-upstream.md).
 
 The branch starts at upstream `1.21.1` revision `68d1299ef688ff9a844c5e16b37876c5122712b5`, so GitHub's compare view shows exactly what the port changed.
