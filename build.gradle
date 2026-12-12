@@ -118,6 +118,10 @@ afterEvaluate {
 
 repositories {
     maven {
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+    maven {
         url = uri(providers.gradleProperty("fundamentumRepo").getOrElse("repo"))
         content { includeGroup "com.fundamentum" }
     }
