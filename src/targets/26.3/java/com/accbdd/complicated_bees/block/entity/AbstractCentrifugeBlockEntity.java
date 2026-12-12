@@ -97,6 +97,7 @@ public abstract class AbstractCentrifugeBlockEntity extends com.accbdd.complicat
             }
         }
         tag.put(OUTPUT_BUFFER_TAG, bufferTag);
+        tag.putInt("processing_progress", progress);
     }
 
     @Override
@@ -108,6 +109,8 @@ public abstract class AbstractCentrifugeBlockEntity extends com.accbdd.complicat
         if (tag.contains(ITEMS_OUTPUT_TAG)) {
             outputItems.deserializeNBT(registries, tag.getCompoundOrEmpty(ITEMS_OUTPUT_TAG));
         }
+        progress = Math.max(0, tag.getIntOr("processing_progress", 0));
+        outputBuffer.clear();
         if (tag.contains(OUTPUT_BUFFER_TAG)) {
             for (Tag itemCompound : tag.getListOrEmpty(OUTPUT_BUFFER_TAG)) {
                 outputBuffer.add(com.accbdd.complicated_bees.port.PortData.loadStack(registries, (CompoundTag) itemCompound));
@@ -129,7 +132,7 @@ public abstract class AbstractCentrifugeBlockEntity extends com.accbdd.complicat
         energyStorage.extractEnergy(getIdleEnergyUsage(), false);
 
         if (!getCurrentlyProcessing().isEmpty() && outputBuffer.empty()) {
-            if (energyStorage.getEnergyStored() > getActiveEnergyUsage()) {
+            if (energyStorage.getEnergyStored() >= getActiveEnergyUsage()) {
                 isCrafting = true;
                 energyStorage.extractEnergy(getActiveEnergyUsage(), false);
                 progress++;
@@ -152,6 +155,7 @@ public abstract class AbstractCentrifugeBlockEntity extends com.accbdd.complicat
         isCrafting = false;
         if (progress > 0) {
             progress--;
+            setChanged();
         }
     }
 

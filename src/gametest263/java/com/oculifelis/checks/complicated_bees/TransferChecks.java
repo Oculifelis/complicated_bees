@@ -2,6 +2,7 @@ package com.oculifelis.checks.complicated_bees;
 
 import com.accbdd.complicated_bees.block.entity.AdaptedItemHandler;
 import com.accbdd.complicated_bees.block.entity.CombinedEnergyStorage;
+import com.accbdd.complicated_bees.block.entity.CentrifugeBlockEntity;
 import com.accbdd.complicated_bees.block.entity.FurnaceGeneratorBlockEntity;
 import com.accbdd.complicated_bees.port.*;
 import com.accbdd.complicated_bees.registry.BlocksRegistration;
@@ -10,6 +11,8 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.network.chat.Component;
+import net.minecraft.util.ProblemReporter;
+import net.minecraft.world.level.storage.TagValueInput;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.neoforged.neoforge.transfer.item.ItemResource;
@@ -60,8 +63,32 @@ public final class TransferChecks {
         var restored=new ItemStackHandler(1);restored.deserializeNBT(h.getLevel().registryAccess(),tag);
         h.assertTrue(restored.getSlots()==2&&restored.getStackInSlot(0).isEmpty(),"saved size and empty slots retained");
         h.assertTrue(restored.getStackInSlot(1).getCount()==7&&ItemStack.isSameItemSameComponents(restored.getStackInSlot(1),named),"count and components retained");
+        checkCentrifuge(h);
         h.succeed();
     }
+
+    private static void checkCentrifuge(GameTestHelper h) {
+        var pos = new BlockPos(2, 1, 2);
+        h.setBlock(pos, BlocksRegistration.CENTRIFUGE.get());
+        var level = h.getLevel();
+        var machine = (CentrifugeBlockEntity) level.getBlockEntity(h.absolutePos(pos));
+        machine.getInputItems().setStackInSlot(0, new ItemStack(Items.HONEY_BOTTLE));
+        int cost = machine.getIdleEnergyUsage() + machine.getActiveEnergyUsage();
+        machine.getEnergyHandler().receiveEnergy(cost, false);
+        machine.tickServer();
+        h.assertTrue(machine.getProgress() == 1 && machine.getStoredPower() == 0, "exact FE advances one tick");
+        machine.outputBuffer.push(new ItemStack(Items.HONEYCOMB, 3));
+        var registries = level.registryAccess();
+        var saved = machine.saveWithoutMetadata(registries);
+        machine.setProgress(0);
+        for (int pass = 0; pass < 2; pass++) {
+            machine.loadWithComponents(TagValueInput.create(ProblemReporter.DISCARDING, registries, saved));
+            h.assertTrue(machine.getProgress() == 1, "in-flight progress survives load");
+            h.assertTrue(machine.outputBuffer.size() == 1 && machine.outputBuffer.peek().getCount() == 3,
+                    "reloading the same save replaces buffered output");
+        }
+    }
+
     public static void energy(GameTestHelper h) {
         var first=new EnergyStorage(100,20,10,30);var second=new EnergyStorage(100,15,12,20);
         var view=PortCapabilities.toNativeEnergy(new CombinedEnergyStorage(first,second));
