@@ -1,0 +1,6 @@
+{"items": [
+ {"id": "a-comb-cell", "title": "A: bee on a comb cell", "detail": "Our own port bee sitting in one big honeycomb cell. No square frame.", "images": [{"src": "a_comb_cell_520.png", "caption": "A, 40 px drawn 13x"}, {"src": "a_comb_cell_40.png", "caption": "real size", "pixel": true}, {"src": "current_icon.png", "caption": "current icon, for comparison"}]},
+ {"id": "b-pair", "title": "B: princess and drone", "detail": "Two species facing each other, a spark between them: breeding.", "images": [{"src": "b_pair_520.png", "caption": "B"}, {"src": "b_pair_40.png", "caption": "real size", "pixel": true}]},
+ {"id": "c-species-fan", "title": "C: three species", "detail": "Three bees in the game's species tints: lots of species.", "images": [{"src": "c_species_fan_520.png", "caption": "C"}, {"src": "c_species_fan_40.png", "caption": "real size", "pixel": true}]},
+ {"id": "d-helix", "title": "D: honey helix", "detail": "A honey double helix with a bee flying past: genetics.", "images": [{"src": "d_helix_520.png", "caption": "D"}, {"src": "d_helix_40.png", "caption": "real size", "pixel": true}]}
+]}

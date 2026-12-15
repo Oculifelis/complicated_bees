@@ -1,0 +1,3 @@
+{"items": [
+ {"id": "a-finished", "title": "Finished icon: bee on a comb cell", "detail": "Direction A, cleaned up. The port's own bee at a clean 2x inside one wax cell, lit from the top left, honey well behind it. 48 px, exports at 240 / 528 / 576 / 1200. The CurseForge icon stays as it is until you mark this Good.", "ask": "Good to replace the CurseForge, wiki and upload-kit icon?", "images": [{"src": "new_480.png", "caption": "finished, 48 px drawn 10x"}, {"src": "small_sizes.png", "caption": "real size and 2x", "pixel": true}, {"src": "sketch_vs_finished.png", "caption": "your pick (left) vs finished (right)"}, {"src": "old_icon.png", "caption": "current icon, for comparison"}]}
+]}

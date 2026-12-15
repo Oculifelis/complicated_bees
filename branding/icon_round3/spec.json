@@ -1,0 +1,3 @@
+{"items": [
+ {"id": "a-as-is", "title": "Icon: your pick A, unchanged", "detail": "The left picture from last round, pixel for pixel. 40 px, exported at whole multiples (240 / 520 / 600 / 1200) so nothing gets blurred or redrawn. The CurseForge icon stays as it is until you mark this Good.", "ask": "Good to replace the CurseForge, wiki and upload-kit icon?", "images": [{"src": "icon_480.png", "caption": "40 px drawn 12x"}, {"src": "small_sizes.png", "caption": "real size and 2x", "pixel": true}, {"src": "old_icon.png", "caption": "current icon, for comparison"}]}
+]}

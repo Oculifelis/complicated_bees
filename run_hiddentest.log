@@ -1,0 +1,941 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :processResources
+> Task :classes
+> Task :downloadAssets UP-TO-DATE
+> Task :prepareClientRun UP-TO-DATE
+
+> Task :runClient
+2026-11-22T16:23:30.811119800Z main WARN Advanced terminal features are not available in this environment
+[11:23:30] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 258ms
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 11.0.16 (CLIENT in DEV)
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: ..\ComplicatedBees-fork\run\26.2\client
+[11:23:31] [main/WARN] [ne.ne.fm.lo.FMLConfig/CORE]: Configuration file ..\ComplicatedBees-fork\run\26.2\client\config\fml.toml is not correct. Correcting
+[11:23:31] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 121) in 38ms
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.16/42d3bfead0ba3aa89c7d45ac29115defc9967219/loader-11.0.16.jar
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.16/2d357375a7ea94a1ca86042d48fa4f719a552894/earlydisplay-11.0.16.jar
+[11:23:31] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because splash screen is disabled
+[11:23:31] [ForkJoinPool.commonPool-worker-2/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[11:23:31] [ForkJoinPool.commonPool-worker-2/INFO] [ne.ne.fm.lo.mo.lo.InDevFolderLocator/CORE]: Got mod coordinates complicated_bees%%..\ComplicatedBees-fork\build\26.2\classes\java\main;complicated_bees%%..\ComplicatedBees-fork\build\26.2\resources\main from env
+[11:23:31] [ForkJoinPool.commonPool-worker-2/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[11:23:31] [ForkJoinPool.commonPool-worker-2/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Complicated Bees 3.6.2+26.2-port.8 (complicated_bees)
+		Hidden Test Kit (dev only) 1.0.0 (hiddentest)
+		Minecraft 26.2 (minecraft)
+		NeoForge 26.2.0.93 (neoforge)
+[11:23:31] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/5f66cc9f59b8efaa942155a3d5a30599bf6640dd/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=FML Env=CLIENT
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Plugins:
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.2.0.93/6c86cacae3e5cd52f4f2307d980f468ad8869126/neoforge-26.2.0.93-universal.jar > net.neoforged.neoforge-coremods-26.2.0.93.jar
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Building game content classloader:
+ - complicated_bees (composite(folder(../ComplicatedBees-fork/build/26.2/classes/java/main), folder(../ComplicatedBees-fork/build/26.2/resources/main)))
+ - hiddentest (jar(mods/hiddentest-26.2-1.0.0.jar))
+ - minecraft (composite(filtered(jar(../ComplicatedBees-fork/build/26.2/moddev/artifacts/minecraft-patched-26.2.0.93.jar)), filtered(jar(../ComplicatedBees-fork/build/26.2/moddev/artifacts/minecraft-patched-26.2.0.93.jar))))
+ - mixinextras.neoforge (jar(C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.2.0.93/6c86cacae3e5cd52f4f2307d980f468ad8869126/neoforge-26.2.0.93-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (composite(filtered(jar(C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.2.0.93/6c86cacae3e5cd52f4f2307d980f468ad8869126/neoforge-26.2.0.93-universal.jar))))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+[11:23:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Built game content classloader in 36ms
+[11:23:34] [Datafixer Bootstrap #0/INFO] [mojang/DataFixerBuilder]: 298 Datafixer optimizations took 548 milliseconds
+[11:23:34] [main/WARN] [os.dr.wi.pe.PerfmonDisabled/]: Invalid registry value type detected for PerfOS counters. Should be REG_DWORD. Ignoring: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\PerfOS\Performance\Disable Performance Counters.
+[11:23:34] [main/WARN] [os.ut.pl.wi.PerfDataUtil/]: Failed to add PDH Counter: \Paging File(_Total)\% Usage, Error code: 0xC0000BB8
+[11:23:34] [main/WARN] [os.ut.pl.wi.PerfCounterQueryHandler/]: Failed to add counter for PDH counter: \Paging File(_Total)\% Usage
+[11:23:34] [main/INFO] [os.ut.pl.wi.PerfCounterQuery/]: Disabling further attempts to query Paging File.
+[11:23:36] [main/WARN] [os.ut.pl.wi.WmiQueryHandler/]: COM exception: Invalid Query: SELECT PERCENTUSAGE FROM Win32_PerfRawData_PerfOS_PagingFile
+[11:23:36] [main/ERROR] [os.dr.wi.re.HkeyPerformanceDataUtil/]: Unable to locate English counter names in registry Perflib 009. Counters may need to be rebuilt: 
+com.sun.jna.platform.win32.Win32Exception: The parameter is incorrect.
+	at com.sun.jna.platform.win32.Advapi32Util.registryGetStringArray(Advapi32Util.java:921) ~[jna-platform-5.17.0.jar:5.17.0 (b0)] {}
+	at com.sun.jna.platform.win32.Advapi32Util.registryGetStringArray(Advapi32Util.java:898) ~[jna-platform-5.17.0.jar:5.17.0 (b0)] {}
+	at oshi.driver.windows.registry.HkeyPerformanceDataUtil.mapCounterIndicesFromRegistry(HkeyPerformanceDataUtil.java:274) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.driver.windows.registry.HkeyPerformanceDataUtil.<clinit>(HkeyPerformanceDataUtil.java:51) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.driver.windows.registry.ProcessPerformanceData.buildProcessMapFromRegistry(ProcessPerformanceData.java:45) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.software.os.windows.WindowsOperatingSystem.queryProcessMapFromRegistry(WindowsOperatingSystem.java:328) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.software.os.windows.WindowsOperatingSystem.processMapToList(WindowsOperatingSystem.java:298) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.software.os.windows.WindowsOperatingSystem.getProcess(WindowsOperatingSystem.java:292) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.software.os.OperatingSystem.getCurrentProcess(OperatingSystem.java:246) [oshi-core-6.9.0.jar:6.9.0] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putSoftware$0(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putSoftware(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.<init>(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.<init>(CrashReport.java:32) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.preload(CrashReport.java:226) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.client.main.Main.main(Main.java:160) [minecraft-patched-26.2.0.93.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-11.0.16.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[11:23:36] [main/WARN] [os.ut.pl.wi.PerfCounterQuery/]: Unable to locate English counter names in registry Perflib 009. Assuming English counters. Error 0x80070057. See https://support.microsoft.com/en-us/help/300956/how-to-manually-rebuild-performance-counter-library-values
+[11:23:36] [main/WARN] [os.ut.pl.wi.PerfCounterWildcardQuery/]: Failed to locate performance object for Process in the registry. Performance counters may be corrupt. Pdh call failed with error code 0xC0000BB8
+[11:23:36] [main/INFO] [os.ut.pl.wi.PerfCounterWildcardQuery/]: Disabling further attempts to query Process.
+[11:23:41] [main/WARN] [os.ut.pl.wi.WmiQueryHandler/]: COM exception: Invalid Query: SELECT NAME,PRIORITYBASE,ELAPSEDTIME,IDPROCESS,CREATINGPROCESSID,IOREADBYTESPERSEC,IOWRITEBYTESPERSEC,PRIVATEBYTES,PAGEFAULTSPERSEC FROM Win32_PerfRawData_PerfProc_Process WHERE NOT Name LIKE "%_Total"
+[11:23:41] [main/WARN] [minecraft/SystemReport]: Failed to get system info for Process Loads
+java.lang.NullPointerException: Cannot invoke "oshi.software.os.OSProcess.getUserTime()" because "process" is null
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putProcessDetails$0(SystemReport.java:191) ~[minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.setDetail(SystemReport.java:96) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putProcessDetails(SystemReport.java:188) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putSoftware$0(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putSoftware(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.<init>(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.<init>(CrashReport.java:32) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.preload(CrashReport.java:226) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.client.main.Main.main(Main.java:160) [minecraft-patched-26.2.0.93.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-11.0.16.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[11:23:41] [main/WARN] [minecraft/SystemReport]: Failed to get system info for Process Virtual Size (MiB)
+java.lang.NullPointerException: Cannot invoke "oshi.software.os.OSProcess.getVirtualSize()" because "process" is null
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putProcessDetails$1(SystemReport.java:208) ~[minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.setDetail(SystemReport.java:96) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putProcessDetails(SystemReport.java:208) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putSoftware$0(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putSoftware(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.<init>(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.<init>(CrashReport.java:32) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.preload(CrashReport.java:226) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.client.main.Main.main(Main.java:160) [minecraft-patched-26.2.0.93.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-11.0.16.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[11:23:41] [main/WARN] [minecraft/SystemReport]: Failed to get system info for Process Resident Size (MiB)
+java.lang.NullPointerException: Cannot invoke "oshi.software.os.OSProcess.getResidentSetSize()" because "process" is null
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putProcessDetails$2(SystemReport.java:209) ~[minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.setDetail(SystemReport.java:96) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putProcessDetails(SystemReport.java:209) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putSoftware$0(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putSoftware(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.<init>(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.<init>(CrashReport.java:32) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.preload(CrashReport.java:226) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.client.main.Main.main(Main.java:160) [minecraft-patched-26.2.0.93.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-11.0.16.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[11:23:41] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, set, time] and [time, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, set, timemarker] and [time, set, time] with inputs: [012]
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, of, clock, set, time] and [time, of, clock, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[11:23:48] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, of, clock, set, timemarker] and [time, of, clock, set, time] with inputs: [012]
+[11:23:48] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.2.0.93, for MC 26.2
+[11:23:48] [modloading-worker-0/INFO] [hi.PlayerScript/]: HIDDENTEST script ..\ComplicatedBees-fork\build\playtest\playtest_26.2.txt with 685 steps
+[11:23:48] [modloading-worker-0/INFO] [hi.HiddenTest/]: HIDDENTEST armed for complicated_bees
+[11:23:49] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[11:23:49] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[11:23:49] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.4.1+2
+[11:23:49] [Render thread/INFO] [minecraft/Minecraft]: Using graphics backend OpenGL, using drivers: 3.3.0 Core Profile Context 26.11.2.261112
+[11:23:49] [Render thread/INFO] [minecraft/Minecraft]: Using graphics device: AMD Radeon RX 6700 XT (ATI Technologies Inc.)
+[11:23:49] [Render thread/INFO] [minecraft/Minecraft]: Using graphics device extensions: GL_ARB_multi_draw_indirect, GL_ARB_buffer_storage, GL_ARB_shader_draw_parameters, GL_ARB_base_instance, GL_KHR_debug, GL_ARB_draw_indirect, GL_ARB_clip_control, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+[11:23:50] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/hiddentest, mod/complicated_bees, mod/neoforge
+[11:23:51] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-17.0.01.hex, loading
+[11:23:51] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_pua-17.0.01.hex, loading
+[11:23:51] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-17.0.01.hex, loading
+[11:23:52] [Render thread/WARN] [mojang/GlProgram]: neoforge:pipeline/item_translucent_unlit shader program does not use sampler Sampler2 defined in the pipeline. This might be a bug.
+[11:23:52] [Render thread/WARN] [mojang/GlProgram]: neoforge:pipeline/item_cutout_unlit shader program does not use sampler Sampler2 defined in the pipeline. This might be a bug.
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[11:23:52] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[11:23:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[11:23:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[11:23:53] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[11:23:53] [Render thread/WARN] [minecraft/DeprecatedTranslationsInfo]: Missing translation key for rename: debug.profiling.start.rebindable
+[11:23:54] [Render thread/WARN] [minecraft/DeprecatedTranslationsInfo]: Missing translation key for rename: gamerule.lavaSourceConversion
+[11:23:55] [Render thread/INFO] [minecraft/LevelStorageSource]: Deleting level hiddentest
+[11:23:55] [Render thread/INFO] [minecraft/LevelStorageSource]: Attempt 1...
+[11:23:55] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST creating superflat world hiddentest
+[11:23:56] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 1798 recipes
+[11:23:56] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1796 advancements
+[11:23:56] [Render thread/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[11:23:57] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 26.2
+[11:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[11:23:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Selecting global world spawn...
+[11:23:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 0 persistent chunks...
+[11:23:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[11:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:overworld
+[11:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:the_end
+[11:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:the_nether
+[11:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[11:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:23:57] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[11:23:57] [Server thread/INFO] [co.ac.co.ComplicatedBees/]: Registered 59 species
+[11:23:57] [Server thread/INFO] [co.ac.co.ComplicatedBees/]: Registered 23 combs
+[11:23:57] [Server thread/INFO] [co.ac.co.ComplicatedBees/]: Registered 19 flowers
+[11:23:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 47 chunks for player spawn...
+[11:23:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[11:23:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 29%
+[11:23:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Time elapsed: 1193 ms
+[11:23:59] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:ca9be334] logged in with entity id 1 at (-4.5, -60.0, -1.5)
+[11:23:59] [Server thread/INFO] [minecraft/MinecraftServer]: Dev joined the game
+[11:23:59] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from Dev due to missing Services public key
+[11:23:59] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 4, from 10
+[11:23:59] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 5, from 0
+[11:23:59] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[11:23:59] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2 advancements
+[11:23:59] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS joined superflat world
+[11:23:59] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[11:23:59] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[11:23:59] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[11:23:59] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[11:23:59] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[11:23:59] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[11:24:01] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST registries complicated_bees: items=108 blocks=65 blockEntities=40 entities=1 fluids=0 menus=17
+[11:24:01] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS registries read (items=108 blocks=65 blockEntities=40 entities=1)
+[11:24:01] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST recipes complicated_bees: 198 loaded in RecipeManager, 199 recipe files, 1 skipped by false conditions
+[11:24:01] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS recipes 198 loaded, 199 files, 1 skipped by false conditions
+[11:24:02] [Render thread/WARN] [minecraft/ModelManager]: Missing item model for location hiddentest:missing_probe
+[11:24:02] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST models complicated_bees: 108 items, 1837 block states checked
+[11:24:02] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS models (108 items, 1837 block states)
+[11:24:02] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS textures
+[11:24:03] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST /time set noon
+[11:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: Set minecraft:overworld to time marker minecraft:noon
+[11:24:03] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST /weather clear
+[11:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: Set the weather to clear
+[11:24:03] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST /gamerule advance_time false
+[11:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: Gamerule advance_time is now set to: false
+[11:24:03] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST /gamerule spawn_mobs false
+[11:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: Gamerule spawn_mobs is now set to: false
+[11:24:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set minecraft:overworld to time marker minecraft:noon]
+[11:24:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set the weather to clear]
+[11:24:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Gamerule advance_time is now set to: false]
+[11:24:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Gamerule spawn_mobs is now set to: false]
+[11:24:03] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST placed 65 of 65 blocks
+[11:24:03] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS placed all 65 blocks
+[11:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Dev to 7.500000, -57.000000, 0.500000
+[11:24:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Teleported Dev to 7.500000, -57.000000, 0.500000]
+[11:24:03] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[11:24:09] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST after 120 ticks 65 of 65 placed blocks still stand
+[11:24:09] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS world ticked and rendered 120 ticks with mod blocks (65/65 still standing)
+[11:24:12] [IO-Worker-3/INFO] [hi.HiddenTest/]: HIDDENTEST screenshot Saved screenshot as hiddentest_complicated_bees.png
+[11:24:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamerule advance_time false -> 0 Gamerule advance_time is now set to: false
+[11:24:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamerule spawn_mobs false -> 0 Gamerule spawn_mobs is now set to: false
+[11:24:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamerule advance_weather false -> 0 Gamerule advance_weather is now set to: false
+[11:24:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /time set day -> 25000 Set minecraft:overworld to time marker minecraft:day
+[11:24:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /weather clear -> -1 Set the weather to clear
+[11:24:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -40 40 -52 -37 minecraft:air -> 0 No blocks were filled
+[11:24:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -40 40 -61 -37 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -36 40 -52 -33 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -36 40 -61 -33 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -32 40 -52 -29 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -32 40 -61 -29 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -28 40 -52 -25 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -28 40 -61 -25 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -24 40 -52 -21 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -24 40 -61 -21 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -20 40 -52 -17 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -20 40 -61 -17 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -16 40 -52 -13 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -16 40 -61 -13 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -12 40 -52 -9 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -12 40 -61 -9 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -8 40 -52 -5 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -8 40 -61 -5 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -4 40 -52 -1 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -4 40 -61 -1 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 0 40 -52 3 minecraft:air -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 0 40 -61 3 minecraft:grass_block -> 0 No blocks were filled
+[11:24:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 4 40 -52 7 minecraft:air -> 16 Successfully filled 16 block(s)
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 4 40 -61 7 minecraft:grass_block -> 3 Successfully filled 3 block(s)
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 8 40 -52 11 minecraft:air -> 16 Successfully filled 16 block(s)
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 8 40 -61 11 minecraft:grass_block -> 3 Successfully filled 3 block(s)
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 12 40 -52 15 minecraft:air -> 16 Successfully filled 16 block(s)
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 12 40 -61 15 minecraft:grass_block -> 1 Successfully filled 1 block(s)
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 16 40 -52 19 minecraft:air -> 16 Successfully filled 16 block(s)
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 16 40 -61 19 minecraft:grass_block -> 0 No blocks were filled
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 20 40 -52 23 minecraft:air -> 1 Successfully filled 1 block(s)
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 20 40 -61 23 minecraft:grass_block -> 0 No blocks were filled
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 24 40 -52 27 minecraft:air -> 0 No blocks were filled
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 24 40 -61 27 minecraft:grass_block -> 0 No blocks were filled
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 0 -60 0 minecraft:crafting_table -> 1 Changed the block at 0, -60, 0
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamemode survival @a -> 1 Set Dev's game mode to Survival Mode
+[11:24:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Your game mode has been updated to Survival Mode
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /effect give @a minecraft:saturation infinite 10 true -> 1 Applied effect Saturation to Dev
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /effect give @a minecraft:resistance infinite 10 true -> 1 Applied effect Resistance to Dev
+[11:24:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 2.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 2.500000
+[11:24:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every crafting recipe through a crafting table
+[11:24:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST craftall complicated_bees: 77 crafting recipes
+[11:24:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /recipe give @a * -> 1660 Unlocked 1798 recipe(s) for Dev
+[11:24:16] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1653 advancements
+[11:24:18] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Drops of Jupiter]
+[11:24:18] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Advanced Products]
+[11:24:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Drops of Jupiter]
+[11:24:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Advanced Products]
+[11:24:18] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1666 advancements
+[11:24:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:ambrosia (complicated_bees:ambrosia made 1xcomplicated_bees:ambrosia)
+[11:24:19] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Diamonds!]
+[11:24:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Diamonds!]
+[11:24:19] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1674 advancements
+[11:24:20] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [A Closer Look]
+[11:24:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [A Closer Look]
+[11:24:20] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1674 advancements
+[11:24:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:analyzer (complicated_bees:analyzer made 1xcomplicated_bees:analyzer)
+[11:24:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:apiarist_boots (complicated_bees:apiarist_boots made 1xcomplicated_bees:apiarist_boots)
+[11:24:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:apiarist_chestplate (complicated_bees:apiarist_chestplate made 1xcomplicated_bees:apiarist_chestplate)
+[11:24:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:apiarist_helmet (complicated_bees:apiarist_helmet made 1xcomplicated_bees:apiarist_helmet)
+[11:24:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:apiarist_leggings (complicated_bees:apiarist_leggings made 1xcomplicated_bees:apiarist_leggings)
+[11:24:25] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Acquire Hardware]
+[11:24:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Acquire Hardware]
+[11:24:25] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1678 advancements
+[11:24:26] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement ['Luxury' Bee Apartments]
+[11:24:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement ['Luxury' Bee Apartments]
+[11:24:26] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1679 advancements
+[11:24:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:apiary (complicated_bees:apiary made 1xcomplicated_bees:apiary)
+[11:24:26] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1680 advancements
+[11:24:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:apid_library (complicated_bees:apid_library made 1xcomplicated_bees:apid_library)
+[11:24:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:autolyzer (complicated_bees:autolyzer made 1xcomplicated_bees:autolyzer)
+[11:24:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:basic_upgrade (complicated_bees:basic_upgrade made 1xcomplicated_bees:basic_upgrade)
+[11:24:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:bee_sorter (complicated_bees:bee_sorter made 1xcomplicated_bees:bee_sorter)
+[11:24:31] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Into Fire]
+[11:24:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Into Fire]
+[11:24:31] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1685 advancements
+[11:24:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:bee_staff (complicated_bees:bee_staff made 1xcomplicated_bees:bee_staff)
+[11:24:32] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1686 advancements
+[11:24:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:candle (complicated_bees:candle made 1xminecraft:candle)
+[11:24:34] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1686 advancements
+[11:24:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:centrifuge (complicated_bees:centrifuge made 1xcomplicated_bees:centrifuge)
+[11:24:35] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Framework for Success]
+[11:24:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Framework for Success]
+[11:24:35] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1686 advancements
+[11:24:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:cold_frame (complicated_bees:cold_frame made 1xcomplicated_bees:cold_frame)
+[11:24:36] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Ice Bucket Challenge]
+[11:24:36] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Who is Cutting Onions?]
+[11:24:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Ice Bucket Challenge]
+[11:24:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Who is Cutting Onions?]
+[11:24:36] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1691 advancements
+[11:24:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:deadly_frame (complicated_bees:deadly_frame made 1xcomplicated_bees:deadly_frame)
+[11:24:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:droplet_to_bottle (complicated_bees:droplet_to_bottle made 1xminecraft:honey_bottle)
+[11:24:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:dry_frame (complicated_bees:dry_frame made 1xcomplicated_bees:dry_frame)
+[11:24:39] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has reached the goal [You Need a Mint]
+[11:24:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has reached the goal [You Need a Mint]
+[11:24:40] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1694 advancements
+[11:24:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:endenic_upgrade (complicated_bees:endenic_upgrade made 1xcomplicated_bees:endenic_upgrade)
+[11:24:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:frame (complicated_bees:frame made 1xcomplicated_bees:frame)
+[11:24:42] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Indust-bee]
+[11:24:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Indust-bee]
+[11:24:42] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1694 advancements
+[11:24:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:furnace_generator (complicated_bees:furnace_generator made 1xcomplicated_bees:furnace_generator)
+[11:24:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_advanced_efficiency_unit (complicated_bees:gyrofuge_advanced_efficiency_unit made 1xcomplicated_bees:gyrofuge_advanced_efficiency_unit)
+[11:24:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_advanced_extraction_unit (complicated_bees:gyrofuge_advanced_extraction_unit made 1xcomplicated_bees:gyrofuge_advanced_extraction_unit)
+[11:24:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_advanced_processing_unit (complicated_bees:gyrofuge_advanced_processing_unit made 1xcomplicated_bees:gyrofuge_advanced_processing_unit)
+[11:24:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_advanced_speed_unit (complicated_bees:gyrofuge_advanced_speed_unit made 1xcomplicated_bees:gyrofuge_advanced_speed_unit)
+[11:24:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_base (complicated_bees:gyrofuge_base made 1xcomplicated_bees:gyrofuge_base)
+[11:24:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_basic_efficiency_unit (complicated_bees:gyrofuge_basic_efficiency_unit made 1xcomplicated_bees:gyrofuge_basic_efficiency_unit)
+[11:24:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_basic_extraction_unit (complicated_bees:gyrofuge_basic_extraction_unit made 1xcomplicated_bees:gyrofuge_basic_extraction_unit)
+[11:24:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_basic_processing_unit (complicated_bees:gyrofuge_basic_processing_unit made 1xcomplicated_bees:gyrofuge_basic_processing_unit)
+[11:24:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_basic_speed_unit (complicated_bees:gyrofuge_basic_speed_unit made 1xcomplicated_bees:gyrofuge_basic_speed_unit)
+[11:24:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_efficiency_unit (complicated_bees:gyrofuge_efficiency_unit made 1xcomplicated_bees:gyrofuge_efficiency_unit)
+[11:24:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_energy_cell (complicated_bees:gyrofuge_energy_cell made 1xcomplicated_bees:gyrofuge_energy_cell)
+[11:24:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_extraction_unit (complicated_bees:gyrofuge_extraction_unit made 1xcomplicated_bees:gyrofuge_extraction_unit)
+[11:24:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_input_hatch (complicated_bees:gyrofuge_input_hatch made 1xcomplicated_bees:gyrofuge_input_hatch)
+[11:24:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_output_hatch (complicated_bees:gyrofuge_output_hatch made 1xcomplicated_bees:gyrofuge_output_hatch)
+[11:25:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_processing_unit (complicated_bees:gyrofuge_processing_unit made 1xcomplicated_bees:gyrofuge_processing_unit)
+[11:25:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:gyrofuge_speed_unit (complicated_bees:gyrofuge_speed_unit made 1xcomplicated_bees:gyrofuge_speed_unit)
+[11:25:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:honey_bread (complicated_bees:honey_bread made 1xcomplicated_bees:honey_bread)
+[11:25:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:honey_generator (complicated_bees:honey_generator made 1xcomplicated_bees:honey_generator)
+[11:25:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:honey_porkchop (complicated_bees:honey_porkchop made 1xcomplicated_bees:honey_porkchop)
+[11:25:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:honeyed_frame (complicated_bees:honeyed_frame made 1xcomplicated_bees:honeyed_frame)
+[11:25:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:honeyed_planks (complicated_bees:honeyed_planks made 8xcomplicated_bees:honeyed_planks)
+[11:25:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:honeyed_stick (complicated_bees:honeyed_stick made 1xcomplicated_bees:honeyed_stick)
+[11:25:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:honeyed_upgrade (complicated_bees:honeyed_upgrade made 1xcomplicated_bees:honeyed_upgrade)
+[11:25:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:hot_frame (complicated_bees:hot_frame made 1xcomplicated_bees:hot_frame)
+[11:25:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_base (complicated_bees:mellarium_base made 1xcomplicated_bees:mellarium_base)
+[11:25:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_energy_cell (complicated_bees:mellarium_energy_cell made 1xcomplicated_bees:mellarium_energy_cell)
+[11:25:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_frame_housing_1 (complicated_bees:mellarium_frame_housing_1 made 1xcomplicated_bees:mellarium_frame_housing_1)
+[11:25:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_frame_housing_2 (complicated_bees:mellarium_frame_housing_2 made 1xcomplicated_bees:mellarium_frame_housing_2)
+[11:25:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_frame_housing_3 (complicated_bees:mellarium_frame_housing_3 made 1xcomplicated_bees:mellarium_frame_housing_3)
+[11:25:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_hydroregulator (complicated_bees:mellarium_hydroregulator made 1xcomplicated_bees:mellarium_hydroregulator)
+[11:25:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_mutator (complicated_bees:mellarium_mutator made 1xcomplicated_bees:mellarium_mutator)
+[11:25:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_output_hatch (complicated_bees:mellarium_output_hatch made 1xcomplicated_bees:mellarium_output_hatch)
+[11:25:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_panel (complicated_bees:mellarium_panel made 4xcomplicated_bees:mellarium_panel)
+[11:25:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_rain_shield (complicated_bees:mellarium_rain_shield made 1xcomplicated_bees:mellarium_rain_shield)
+[11:25:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_skybox (complicated_bees:mellarium_skybox made 1xcomplicated_bees:mellarium_skybox)
+[11:25:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_temp_unit (complicated_bees:mellarium_temp_unit made 1xcomplicated_bees:mellarium_temp_unit)
+[11:25:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:mellarium_temporal_simulator (complicated_bees:mellarium_temporal_simulator made 1xcomplicated_bees:mellarium_temporal_simulator)
+[11:25:28] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Weathervane]
+[11:25:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Weathervane]
+[11:25:28] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1695 advancements
+[11:25:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:meter (complicated_bees:meter made 1xcomplicated_bees:meter)
+[11:25:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:microscope (complicated_bees:microscope made 1xcomplicated_bees:microscope)
+[11:25:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:restrictive_frame (complicated_bees:restrictive_frame made 1xcomplicated_bees:restrictive_frame)
+[11:25:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:royal_upgrade (complicated_bees:royal_upgrade made 1xcomplicated_bees:royal_upgrade)
+[11:25:33] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Complicated Bees]
+[11:25:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Complicated Bees]
+[11:25:33] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1695 advancements
+[11:25:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:scoop (complicated_bees:scoop made 1xcomplicated_bees:scoop)
+[11:25:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:shard_to_pearl (complicated_bees:shard_to_pearl made 1xminecraft:ender_pearl)
+[11:25:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:silky_upgrade (complicated_bees:silky_upgrade made 1xcomplicated_bees:silky_upgrade)
+[11:25:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:soothing_frame (complicated_bees:soothing_frame made 1xcomplicated_bees:soothing_frame)
+[11:25:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:string_from_silk (complicated_bees:string_from_silk made 1xminecraft:string)
+[11:25:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:twisted_upgrade (complicated_bees:twisted_upgrade made 1xcomplicated_bees:twisted_upgrade)
+[11:25:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:twisting_frame (complicated_bees:twisting_frame made 1xcomplicated_bees:twisting_frame)
+[11:25:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:wax_block (complicated_bees:wax_block made 1xcomplicated_bees:wax_block)
+[11:25:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:wax_bricks (complicated_bees:wax_bricks made 4xcomplicated_bees:wax_bricks)
+[11:25:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:waxed_frame (complicated_bees:waxed_frame made 1xcomplicated_bees:waxed_frame)
+[11:25:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:waxed_stick (complicated_bees:waxed_stick made 1xcomplicated_bees:waxed_stick)
+[11:25:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:waxed_upgrade (complicated_bees:waxed_upgrade made 1xcomplicated_bees:waxed_upgrade)
+[11:25:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:wet_frame (complicated_bees:wet_frame made 1xcomplicated_bees:wet_frame)
+[11:25:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:withered_upgrade (complicated_bees:withered_upgrade made 2xcomplicated_bees:withered_upgrade)
+[11:25:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft complicated_bees:woven_mesh (complicated_bees:woven_mesh made 1xcomplicated_bees:woven_mesh)
+[11:25:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[11:25:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every block placed by the player and kept (61)
+[11:25:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 8.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 8.500000
+[11:25:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 6 40 -52 9 minecraft:air -> 0 No blocks were filled
+[11:25:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 6 40 -61 9 minecraft:grass_block -> 0 No blocks were filled
+[11:25:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 8.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 8.500000
+[11:25:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:25:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:apiary
+[11:25:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:25:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 6 up holding minecraft:air -> Pass[]
+[11:25:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 2.5 -60 8.5 180 60 -> 1 Teleported Dev to 2.500000, -60.000000, 8.500000
+[11:25:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:25:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:apid_library
+[11:25:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:25:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 6 up holding minecraft:air -> Pass[]
+[11:25:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 4.5 -60 8.5 180 60 -> 1 Teleported Dev to 4.500000, -60.000000, 8.500000
+[11:25:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:25:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:autolyzer
+[11:25:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:25:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 6 up holding minecraft:air -> Pass[]
+[11:25:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 8.5 180 60 -> 1 Teleported Dev to 6.500000, -60.000000, 8.500000
+[11:25:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:25:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:bee_nest
+[11:25:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:25:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 6 up holding minecraft:air -> Pass[]
+[11:25:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 8.5 -60 8.5 180 60 -> 1 Teleported Dev to 8.500000, -60.000000, 8.500000
+[11:25:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:25:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:bee_sorter
+[11:25:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:25:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 6 up holding minecraft:air -> Pass[]
+[11:25:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 10.5 -60 8.5 180 60 -> 1 Teleported Dev to 10.500000, -60.000000, 8.500000
+[11:25:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:25:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:centrifuge
+[11:25:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:25:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 6 up holding minecraft:air -> Pass[]
+[11:25:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 12.5 -60 8.5 180 60 -> 1 Teleported Dev to 12.500000, -60.000000, 8.500000
+[11:25:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:25:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:chiseled_wax
+[11:26:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 14.5 -60 8.5 180 60 -> 1 Teleported Dev to 14.500000, -60.000000, 8.500000
+[11:26:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:furnace_generator
+[11:26:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 8.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 8.500000
+[11:26:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_advanced_efficiency_unit
+[11:26:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 18.5 -60 8.5 180 60 -> 1 Teleported Dev to 18.500000, -60.000000, 8.500000
+[11:26:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_advanced_extraction_unit
+[11:26:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 20.5 -60 8.5 180 60 -> 1 Teleported Dev to 20.500000, -60.000000, 8.500000
+[11:26:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_advanced_processing_unit
+[11:26:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 22.5 -60 8.5 180 60 -> 1 Teleported Dev to 22.500000, -60.000000, 8.500000
+[11:26:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_advanced_speed_unit
+[11:26:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 24.5 -60 8.5 180 60 -> 1 Teleported Dev to 24.500000, -60.000000, 8.500000
+[11:26:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_base
+[11:26:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 26.5 -60 8.5 180 60 -> 1 Teleported Dev to 26.500000, -60.000000, 8.500000
+[11:26:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_basic_efficiency_unit
+[11:26:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 28.5 -60 8.5 180 60 -> 1 Teleported Dev to 28.500000, -60.000000, 8.500000
+[11:26:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_basic_extraction_unit
+[11:26:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 30.5 -60 8.5 180 60 -> 1 Teleported Dev to 30.500000, -60.000000, 8.500000
+[11:26:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_basic_processing_unit
+[11:26:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 6 up holding minecraft:air -> Pass[]
+[11:26:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 12.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 12.500000
+[11:26:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 10 40 -52 13 minecraft:air -> 0 No blocks were filled
+[11:26:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 10 40 -61 13 minecraft:grass_block -> 0 No blocks were filled
+[11:26:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 12.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 12.500000
+[11:26:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_basic_speed_unit
+[11:26:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 2.5 -60 12.5 180 60 -> 1 Teleported Dev to 2.500000, -60.000000, 12.500000
+[11:26:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_efficiency_unit
+[11:26:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 4.5 -60 12.5 180 60 -> 1 Teleported Dev to 4.500000, -60.000000, 12.500000
+[11:26:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_energy_cell
+[11:26:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 12.5 180 60 -> 1 Teleported Dev to 6.500000, -60.000000, 12.500000
+[11:26:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_extraction_unit
+[11:26:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 8.5 -60 12.5 180 60 -> 1 Teleported Dev to 8.500000, -60.000000, 12.500000
+[11:26:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_input_hatch
+[11:26:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 10.5 -60 12.5 180 60 -> 1 Teleported Dev to 10.500000, -60.000000, 12.500000
+[11:26:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_output_hatch
+[11:26:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 12.5 -60 12.5 180 60 -> 1 Teleported Dev to 12.500000, -60.000000, 12.500000
+[11:26:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_processing_unit
+[11:26:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 14.5 -60 12.5 180 60 -> 1 Teleported Dev to 14.500000, -60.000000, 12.500000
+[11:26:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:gyrofuge_speed_unit
+[11:26:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 12.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 12.500000
+[11:26:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honey_generator
+[11:26:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 18.5 -60 12.5 180 60 -> 1 Teleported Dev to 18.500000, -60.000000, 12.500000
+[11:26:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_button
+[11:26:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 20.5 -60 12.5 180 60 -> 1 Teleported Dev to 20.500000, -60.000000, 12.500000
+[11:26:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_door
+[11:26:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 22.5 -60 12.5 180 60 -> 1 Teleported Dev to 22.500000, -60.000000, 12.500000
+[11:26:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_fence
+[11:26:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 24.5 -60 12.5 180 60 -> 1 Teleported Dev to 24.500000, -60.000000, 12.500000
+[11:26:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_fence_gate
+[11:26:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 26.5 -60 12.5 180 60 -> 1 Teleported Dev to 26.500000, -60.000000, 12.500000
+[11:26:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_hanging_sign
+[11:26:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 26 -59 10 minecraft:stone -> 1 Changed the block at 26, -59, 10
+[11:26:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -59, 10 down holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -59, 10 down holding minecraft:air -> Pass[]
+[11:26:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 28.5 -60 12.5 180 60 -> 1 Teleported Dev to 28.500000, -60.000000, 12.500000
+[11:26:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_planks
+[11:26:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 30.5 -60 12.5 180 60 -> 1 Teleported Dev to 30.500000, -60.000000, 12.500000
+[11:26:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_pressure_plate
+[11:26:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 10 up holding minecraft:air -> Pass[]
+[11:26:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 16.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 16.500000
+[11:26:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 14 40 -52 17 minecraft:air -> 0 No blocks were filled
+[11:26:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 14 40 -61 17 minecraft:grass_block -> 0 No blocks were filled
+[11:26:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 16.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 16.500000
+[11:26:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_sign
+[11:26:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 2.5 -60 16.5 180 60 -> 1 Teleported Dev to 2.500000, -60.000000, 16.500000
+[11:26:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_slab
+[11:26:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 4.5 -60 16.5 180 60 -> 1 Teleported Dev to 4.500000, -60.000000, 16.500000
+[11:26:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_stairs
+[11:26:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 16.5 180 60 -> 1 Teleported Dev to 6.500000, -60.000000, 16.500000
+[11:26:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:honeyed_trapdoor
+[11:26:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 8.5 -60 16.5 180 60 -> 1 Teleported Dev to 8.500000, -60.000000, 16.500000
+[11:26:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_base
+[11:26:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 10.5 -60 16.5 180 60 -> 1 Teleported Dev to 10.500000, -60.000000, 16.500000
+[11:26:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_energy_cell
+[11:26:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 12.5 -60 16.5 180 60 -> 1 Teleported Dev to 12.500000, -60.000000, 16.500000
+[11:26:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_frame_housing_1
+[11:26:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 14.5 -60 16.5 180 60 -> 1 Teleported Dev to 14.500000, -60.000000, 16.500000
+[11:26:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_frame_housing_2
+[11:26:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 16.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 16.500000
+[11:26:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_frame_housing_3
+[11:26:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 18.5 -60 16.5 180 60 -> 1 Teleported Dev to 18.500000, -60.000000, 16.500000
+[11:26:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_hydroregulator
+[11:26:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 20.5 -60 16.5 180 60 -> 1 Teleported Dev to 20.500000, -60.000000, 16.500000
+[11:26:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_mutator
+[11:26:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 22.5 -60 16.5 180 60 -> 1 Teleported Dev to 22.500000, -60.000000, 16.500000
+[11:26:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_output_hatch
+[11:26:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 24.5 -60 16.5 180 60 -> 1 Teleported Dev to 24.500000, -60.000000, 16.500000
+[11:26:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_rain_shield
+[11:26:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 26.5 -60 16.5 180 60 -> 1 Teleported Dev to 26.500000, -60.000000, 16.500000
+[11:26:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_skybox
+[11:26:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 28.5 -60 16.5 180 60 -> 1 Teleported Dev to 28.500000, -60.000000, 16.500000
+[11:26:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_temp_unit
+[11:26:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 30.5 -60 16.5 180 60 -> 1 Teleported Dev to 30.500000, -60.000000, 16.500000
+[11:26:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:26:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:mellarium_temporal_simulator
+[11:26:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:26:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 14 up holding minecraft:air -> Pass[]
+[11:26:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 20.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 20.500000
+[11:27:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 18 40 -52 21 minecraft:air -> 0 No blocks were filled
+[11:27:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 18 40 -61 21 minecraft:grass_block -> 0 No blocks were filled
+[11:27:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 20.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 20.500000
+[11:27:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:microscope
+[11:27:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 2.5 -60 20.5 180 60 -> 1 Teleported Dev to 2.500000, -60.000000, 20.500000
+[11:27:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:smooth_wax
+[11:27:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 4.5 -60 20.5 180 60 -> 1 Teleported Dev to 4.500000, -60.000000, 20.500000
+[11:27:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:smooth_wax_slab
+[11:27:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 20.5 180 60 -> 1 Teleported Dev to 6.500000, -60.000000, 20.500000
+[11:27:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:smooth_wax_stairs
+[11:27:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 8.5 -60 20.5 180 60 -> 1 Teleported Dev to 8.500000, -60.000000, 20.500000
+[11:27:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:smooth_wax_wall
+[11:27:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 10.5 -60 20.5 180 60 -> 1 Teleported Dev to 10.500000, -60.000000, 20.500000
+[11:27:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:wax_block
+[11:27:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 12.5 -60 20.5 180 60 -> 1 Teleported Dev to 12.500000, -60.000000, 20.500000
+[11:27:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:wax_block_slab
+[11:27:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 14.5 -60 20.5 180 60 -> 1 Teleported Dev to 14.500000, -60.000000, 20.500000
+[11:27:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:wax_block_stairs
+[11:27:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 20.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 20.500000
+[11:27:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:wax_block_wall
+[11:27:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 18.5 -60 20.5 180 60 -> 1 Teleported Dev to 18.500000, -60.000000, 20.500000
+[11:27:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:wax_brick_slab
+[11:27:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 20.5 -60 20.5 180 60 -> 1 Teleported Dev to 20.500000, -60.000000, 20.500000
+[11:27:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:wax_brick_stairs
+[11:27:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 22.5 -60 20.5 180 60 -> 1 Teleported Dev to 22.500000, -60.000000, 20.500000
+[11:27:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:wax_brick_wall
+[11:27:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 24.5 -60 20.5 180 60 -> 1 Teleported Dev to 24.500000, -60.000000, 20.500000
+[11:27:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:wax_bricks
+[11:27:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 18 up holding minecraft:air -> Pass[]
+[11:27:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 8.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 8.500000
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 0 -60 6 complicated_bees:apiary -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept apiary (execute if block 0 -60 6 complicated_bees:apiary -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 2 -60 6 complicated_bees:apid_library -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept apid_library (execute if block 2 -60 6 complicated_bees:apid_library -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 4 -60 6 complicated_bees:autolyzer -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept autolyzer (execute if block 4 -60 6 complicated_bees:autolyzer -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 6 -60 6 complicated_bees:bee_nest -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept bee_nest (execute if block 6 -60 6 complicated_bees:bee_nest -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 8 -60 6 complicated_bees:bee_sorter -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept bee_sorter (execute if block 8 -60 6 complicated_bees:bee_sorter -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 10 -60 6 complicated_bees:centrifuge -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept centrifuge (execute if block 10 -60 6 complicated_bees:centrifuge -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 12 -60 6 complicated_bees:chiseled_wax -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept chiseled_wax (execute if block 12 -60 6 complicated_bees:chiseled_wax -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 14 -60 6 complicated_bees:furnace_generator -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept furnace_generator (execute if block 14 -60 6 complicated_bees:furnace_generator -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 16 -60 6 complicated_bees:gyrofuge_advanced_efficiency_unit -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_advanced_efficiency_unit (execute if block 16 -60 6 complicated_bees:gyrofuge_advanced_efficiency_unit -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 18 -60 6 complicated_bees:gyrofuge_advanced_extraction_unit -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_advanced_extraction_unit (execute if block 18 -60 6 complicated_bees:gyrofuge_advanced_extraction_unit -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 20 -60 6 complicated_bees:gyrofuge_advanced_processing_unit -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_advanced_processing_unit (execute if block 20 -60 6 complicated_bees:gyrofuge_advanced_processing_unit -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 22 -60 6 complicated_bees:gyrofuge_advanced_speed_unit -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_advanced_speed_unit (execute if block 22 -60 6 complicated_bees:gyrofuge_advanced_speed_unit -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 24 -60 6 complicated_bees:gyrofuge_base -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_base (execute if block 24 -60 6 complicated_bees:gyrofuge_base -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 26 -60 6 complicated_bees:gyrofuge_basic_efficiency_unit -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_basic_efficiency_unit (execute if block 26 -60 6 complicated_bees:gyrofuge_basic_efficiency_unit -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 28 -60 6 complicated_bees:gyrofuge_basic_extraction_unit -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_basic_extraction_unit (execute if block 28 -60 6 complicated_bees:gyrofuge_basic_extraction_unit -> 1 Test passed)
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 30 -60 6 complicated_bees:gyrofuge_basic_processing_unit -> 1 Test passed
+[11:27:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_basic_processing_unit (execute if block 30 -60 6 complicated_bees:gyrofuge_basic_processing_unit -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 12.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 12.500000
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 0 -60 10 complicated_bees:gyrofuge_basic_speed_unit -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_basic_speed_unit (execute if block 0 -60 10 complicated_bees:gyrofuge_basic_speed_unit -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 2 -60 10 complicated_bees:gyrofuge_efficiency_unit -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_efficiency_unit (execute if block 2 -60 10 complicated_bees:gyrofuge_efficiency_unit -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 4 -60 10 complicated_bees:gyrofuge_energy_cell -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_energy_cell (execute if block 4 -60 10 complicated_bees:gyrofuge_energy_cell -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 6 -60 10 complicated_bees:gyrofuge_extraction_unit -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_extraction_unit (execute if block 6 -60 10 complicated_bees:gyrofuge_extraction_unit -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 8 -60 10 complicated_bees:gyrofuge_input_hatch -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_input_hatch (execute if block 8 -60 10 complicated_bees:gyrofuge_input_hatch -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 10 -60 10 complicated_bees:gyrofuge_output_hatch -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_output_hatch (execute if block 10 -60 10 complicated_bees:gyrofuge_output_hatch -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 12 -60 10 complicated_bees:gyrofuge_processing_unit -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_processing_unit (execute if block 12 -60 10 complicated_bees:gyrofuge_processing_unit -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 14 -60 10 complicated_bees:gyrofuge_speed_unit -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept gyrofuge_speed_unit (execute if block 14 -60 10 complicated_bees:gyrofuge_speed_unit -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 16 -60 10 complicated_bees:honey_generator -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honey_generator (execute if block 16 -60 10 complicated_bees:honey_generator -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 18 -60 10 complicated_bees:honeyed_button -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_button (execute if block 18 -60 10 complicated_bees:honeyed_button -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 20 -60 10 complicated_bees:honeyed_door -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_door (execute if block 20 -60 10 complicated_bees:honeyed_door -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 22 -60 10 complicated_bees:honeyed_fence -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_fence (execute if block 22 -60 10 complicated_bees:honeyed_fence -> 1 Test passed)
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 24 -60 10 complicated_bees:honeyed_fence_gate -> 1 Test passed
+[11:27:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_fence_gate (execute if block 24 -60 10 complicated_bees:honeyed_fence_gate -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 26 -60 10 complicated_bees:honeyed_hanging_sign -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_hanging_sign (execute if block 26 -60 10 complicated_bees:honeyed_hanging_sign -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 28 -60 10 complicated_bees:honeyed_planks -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_planks (execute if block 28 -60 10 complicated_bees:honeyed_planks -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 30 -60 10 complicated_bees:honeyed_pressure_plate -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_pressure_plate (execute if block 30 -60 10 complicated_bees:honeyed_pressure_plate -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 16.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 16.500000
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 0 -60 14 complicated_bees:honeyed_sign -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_sign (execute if block 0 -60 14 complicated_bees:honeyed_sign -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 2 -60 14 complicated_bees:honeyed_slab -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_slab (execute if block 2 -60 14 complicated_bees:honeyed_slab -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 4 -60 14 complicated_bees:honeyed_stairs -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_stairs (execute if block 4 -60 14 complicated_bees:honeyed_stairs -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 6 -60 14 complicated_bees:honeyed_trapdoor -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept honeyed_trapdoor (execute if block 6 -60 14 complicated_bees:honeyed_trapdoor -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 8 -60 14 complicated_bees:mellarium_base -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_base (execute if block 8 -60 14 complicated_bees:mellarium_base -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 10 -60 14 complicated_bees:mellarium_energy_cell -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_energy_cell (execute if block 10 -60 14 complicated_bees:mellarium_energy_cell -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 12 -60 14 complicated_bees:mellarium_frame_housing_1 -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_frame_housing_1 (execute if block 12 -60 14 complicated_bees:mellarium_frame_housing_1 -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 14 -60 14 complicated_bees:mellarium_frame_housing_2 -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_frame_housing_2 (execute if block 14 -60 14 complicated_bees:mellarium_frame_housing_2 -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 16 -60 14 complicated_bees:mellarium_frame_housing_3 -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_frame_housing_3 (execute if block 16 -60 14 complicated_bees:mellarium_frame_housing_3 -> 1 Test passed)
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 18 -60 14 complicated_bees:mellarium_hydroregulator -> 1 Test passed
+[11:27:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_hydroregulator (execute if block 18 -60 14 complicated_bees:mellarium_hydroregulator -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 20 -60 14 complicated_bees:mellarium_mutator -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_mutator (execute if block 20 -60 14 complicated_bees:mellarium_mutator -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 22 -60 14 complicated_bees:mellarium_output_hatch -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_output_hatch (execute if block 22 -60 14 complicated_bees:mellarium_output_hatch -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 24 -60 14 complicated_bees:mellarium_rain_shield -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_rain_shield (execute if block 24 -60 14 complicated_bees:mellarium_rain_shield -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 26 -60 14 complicated_bees:mellarium_skybox -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_skybox (execute if block 26 -60 14 complicated_bees:mellarium_skybox -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 28 -60 14 complicated_bees:mellarium_temp_unit -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_temp_unit (execute if block 28 -60 14 complicated_bees:mellarium_temp_unit -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 30 -60 14 complicated_bees:mellarium_temporal_simulator -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mellarium_temporal_simulator (execute if block 30 -60 14 complicated_bees:mellarium_temporal_simulator -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 20.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 20.500000
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 0 -60 18 complicated_bees:microscope -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept microscope (execute if block 0 -60 18 complicated_bees:microscope -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 2 -60 18 complicated_bees:smooth_wax -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept smooth_wax (execute if block 2 -60 18 complicated_bees:smooth_wax -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 4 -60 18 complicated_bees:smooth_wax_slab -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept smooth_wax_slab (execute if block 4 -60 18 complicated_bees:smooth_wax_slab -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 6 -60 18 complicated_bees:smooth_wax_stairs -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept smooth_wax_stairs (execute if block 6 -60 18 complicated_bees:smooth_wax_stairs -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 8 -60 18 complicated_bees:smooth_wax_wall -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept smooth_wax_wall (execute if block 8 -60 18 complicated_bees:smooth_wax_wall -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 10 -60 18 complicated_bees:wax_block -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept wax_block (execute if block 10 -60 18 complicated_bees:wax_block -> 1 Test passed)
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 12 -60 18 complicated_bees:wax_block_slab -> 1 Test passed
+[11:27:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept wax_block_slab (execute if block 12 -60 18 complicated_bees:wax_block_slab -> 1 Test passed)
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 14 -60 18 complicated_bees:wax_block_stairs -> 1 Test passed
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept wax_block_stairs (execute if block 14 -60 18 complicated_bees:wax_block_stairs -> 1 Test passed)
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 16 -60 18 complicated_bees:wax_block_wall -> 1 Test passed
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept wax_block_wall (execute if block 16 -60 18 complicated_bees:wax_block_wall -> 1 Test passed)
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 18 -60 18 complicated_bees:wax_brick_slab -> 1 Test passed
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept wax_brick_slab (execute if block 18 -60 18 complicated_bees:wax_brick_slab -> 1 Test passed)
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 20 -60 18 complicated_bees:wax_brick_stairs -> 1 Test passed
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept wax_brick_stairs (execute if block 20 -60 18 complicated_bees:wax_brick_stairs -> 1 Test passed)
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 22 -60 18 complicated_bees:wax_brick_wall -> 1 Test passed
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept wax_brick_wall (execute if block 22 -60 18 complicated_bees:wax_brick_wall -> 1 Test passed)
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 24 -60 18 complicated_bees:wax_bricks -> 1 Test passed
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept wax_bricks (execute if block 24 -60 18 complicated_bees:wax_bricks -> 1 Test passed)
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- survival loop
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 2.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 2.500000
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /difficulty normal -> 0 The difficulty has been set to Normal
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /time set day -> 49000 Set minecraft:overworld to time marker minecraft:day
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /weather clear -> -1 Set the weather to clear
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- scoop a forest nest for a princess and drones
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 40 -60 37 0 0 -> 1 Teleported Dev to 40.500000, -60.000000, 37.500000
+[11:27:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xcomplicated_bees:apiary
+[11:27:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 44 -60 40 complicated_bees:bee_nest{species:"complicated_bees:forest"} -> 1 Changed the block at 44, -60, 40
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a mine 44 -60 40 complicated_bees:scoop -> 3 Dropped 3 items from loot table complicated_bees:blocks/bee_nest
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 44 -60 40 minecraft:air -> 1 Changed the block at 44, -60, 40
+[11:27:27] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Not So Complicated]
+[11:27:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Not So Complicated]
+[11:27:27] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1695 advancements
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if items entity @a container.* complicated_bees:princess -> 1 Test passed. Count: 1
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS scoop gives a princess (execute if items entity @a container.* complicated_bees:princess -> 1 Test passed. Count: 1)
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if items entity @a container.* complicated_bees:drone -> 2 Test passed. Count: 2
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS scoop gives drones (execute if items entity @a container.* complicated_bees:drone -> 2 Test passed. Count: 2)
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- apiary: princess + drone among flowers, wait for combs
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill 36 -60 36 44 -60 44 minecraft:poppy -> 81 Successfully filled 81 block(s)
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 40 -60 40 minecraft:air -> 1 Changed the block at 40, -60, 40
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 40 -60 39 minecraft:air -> 1 Changed the block at 40, -60, 39
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 40 -60 38 minecraft:air -> 1 Changed the block at 40, -60, 38
+[11:27:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 40 -60 37 minecraft:air -> 1 Changed the block at 40, -60, 37
+[11:27:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 40, -61, 40 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 40 -60 40 complicated_bees:apiary -> 1 Test passed
+[11:27:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS apiary placed (execute if block 40 -60 40 complicated_bees:apiary -> 1 Test passed)
+[11:27:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 40, -60, 40 north holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:27:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS apiary opens (open menu complicated_bees:apiary)
+[11:27:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST menu complicated_bees:apiary id 78: 0(c0)=0xminecraft:air 1(c1)=0xminecraft:air 2(c0)=0xminecraft:air 3(c1)=0xminecraft:air 4(c2)=0xminecraft:air 5(c0)=0xminecraft:air 6(c1)=0xminecraft:air 7(c2)=0xminecraft:air 8(c3)=0xminecraft:air 9(c4)=0xminecraft:air 10(c5)=0xminecraft:air 11(c6)=0xminecraft:air 40(inv)=1xcomplicated_bees:princess{complicated_bees:bee=>Bee[age=0.0, analyzed=false, generation=0, genome=Genome[primary=com.accbdd.complicated_bees.bees.Chromosome@59e12837, secondary=com.accbdd.complicated_bees.bees.Chromosome@c1b6317f], mate=Genome[primary=com.accbdd.complicated_bees.bees.Chromosome@1f, secondary=com.accbdd.complicated_bees.bees.Chromosome@1f], species=complicated_bees:forest]} 41(inv)=2xcomplicated_bees:drone{complicated_bees:bee=>Bee[age=0.0, analyzed=false, generation=0, genome=Genome[primary=com.accbdd.complicated_bees.bees.Chromosome@ad642a01, secondary=com.accbdd.complicated_bees.bees.Chromosome@9685474d], mate=Genome[primary=com.accbdd.complicated_bees.bees.Chromosome@1f, secondary=com.accbdd.complicated_bees.bees.Chromosome@1f], species=complicated_bees:forest]} 42(inv)=1xcomplicated_bees:comb{complicated_bees:comb_type=>complicated_bees:honey}
+[11:27:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST put complicated_bees:princess x1 from slot 40 into slot 0 -> 1 complicated_bees:princess
+[11:27:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST put complicated_bees:drone x1 from slot 41 into slot 1 -> 1 complicated_bees:drone
+[11:29:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 40, -60, 40 north holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST menu complicated_bees:apiary id 79: 0(c0)=1xcomplicated_bees:queen{complicated_bees:bee=>Bee[age=12.0, analyzed=false, generation=0, genome=Genome[primary=com.accbdd.complicated_bees.bees.Chromosome@baeef838, secondary=com.accbdd.complicated_bees.bees.Chromosome@9a88072e], mate=Genome[primary=com.accbdd.complicated_bees.bees.Chromosome@a56a8b5b, secondary=com.accbdd.complicated_bees.bees.Chromosome@aeeeb978], species=complicated_bees:forest]} 1(c1)=0xminecraft:air 2(c0)=0xminecraft:air 3(c1)=0xminecraft:air 4(c2)=0xminecraft:air 5(c0)=2xcomplicated_bees:comb{complicated_bees:comb_type=>complicated_bees:honey} 6(c1)=0xminecraft:air 7(c2)=0xminecraft:air 8(c3)=0xminecraft:air 9(c4)=0xminecraft:air 10(c5)=0xminecraft:air 11(c6)=0xminecraft:air 41(inv)=1xcomplicated_bees:drone{complicated_bees:bee=>Bee[age=0.0, analyzed=false, generation=0, genome=Genome[primary=com.accbdd.complicated_bees.bees.Chromosome@8435c91a, secondary=com.accbdd.complicated_bees.bees.Chromosome@a6684e04], mate=Genome[primary=com.accbdd.complicated_bees.bees.Chromosome@1f, secondary=com.accbdd.complicated_bees.bees.Chromosome@1f], species=complicated_bees:forest]} 42(inv)=1xcomplicated_bees:comb{complicated_bees:comb_type=>complicated_bees:honey}
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS apiary makes combs (slot 5 has 2 complicated_bees:comb)
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- broken apiary drops itself
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a complicated_bees:apiary -> 0 No items were found on player Dev
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a mine 40 -60 40 minecraft:iron_pickaxe -> 1 Dropped 1 [item.complicated_bees.apiary] from loot table complicated_bees:blocks/apiary
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if items entity @a container.* complicated_bees:apiary -> 1 Test passed. Count: 1
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS apiary drops itself (execute if items entity @a container.* complicated_bees:apiary -> 1 Test passed. Count: 1)
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- wear the apiarist set (log is scanned for missing textures afterwards)
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /item replace entity @a armor.head with complicated_bees:apiarist_helmet -> 1 Replaced a slot on Dev with [Apiarist's Helmet]
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /item replace entity @a armor.chest with complicated_bees:apiarist_chestplate -> 1 Replaced a slot on Dev with [Apiarist's Chestplate]
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /item replace entity @a armor.legs with complicated_bees:apiarist_leggings -> 1 Replaced a slot on Dev with [Apiarist's Leggings]
+[11:29:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /item replace entity @a armor.feet with complicated_bees:apiarist_boots -> 1 Replaced a slot on Dev with [Apiarist's Boots]
+[11:29:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if items entity @a armor.legs complicated_bees:apiarist_leggings -> 1 Test passed. Count: 1
+[11:29:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS armour worn (execute if items entity @a armor.legs complicated_bees:apiarist_leggings -> 1 Test passed. Count: 1)
+[11:29:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- survival basics
+[11:29:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /effect give @a minecraft:hunger 3 50 -> 1 Applied effect Hunger to Dev
+[11:29:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 4xcomplicated_bees:honey_bread
+[11:29:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST useair holding complicated_bees:apiary -> Pass[]
+[11:29:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- end
+[11:29:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST script finished: 145 pass, 0 fail
+[11:29:42] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST script result 145 pass, 0 fail
+[11:29:42] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST RESULT PASS (0 fail lines)
+[11:29:42] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST done
+[11:29:42] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[11:29:42] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[11:29:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[11:29:42] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Disconnected
+[11:29:42] [Server thread/INFO] [minecraft/MinecraftServer]: Dev left the game
+[11:29:42] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[11:29:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[11:29:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:overworld
+[11:29:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:the_end
+[11:29:43] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:the_nether
+[11:29:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[11:29:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:29:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:29:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:29:43] [Render thread/INFO] [ne.ne.fm.lo.FMLLoader/]: Closing FML Loader 7dd955c7
+[11:29:43] [Render thread/INFO] [ne.ne.fm.ModLoader/]: Clearing ModLoader
+
+[Incubating] Problems report is available at: ../ComplicatedBees-fork/build/26.2/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 6m 28s
+6 actionable tasks: 2 executed, 4 up-to-date

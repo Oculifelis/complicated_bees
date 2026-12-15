@@ -1,0 +1,67 @@
+{
+ "items": [
+  {
+   "id": "a_gene_bee",
+   "title": "Icon direction A: one big bee",
+   "detail": "Trees layout: one subject filling the badge, gene-coloured specks round it like the Trees fruit. Early direction, 40 px, same size as the Trees logo. Pick one and I finish only that one at this pixel size.",
+   "ask": "Is this the direction for the Complicated Bees Unofficial logo?",
+   "images": [
+    {
+     "src": "a_gene_bee_480.png",
+     "caption": "40 px drawn 12x"
+    },
+    {
+     "src": "a_gene_bee_family.png",
+     "caption": "beside Complicated Trees and Genetic Industry"
+    },
+    {
+     "src": "a_gene_bee_small.png",
+     "caption": "real size and 2x",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "b_helix_bee",
+   "title": "Icon direction B: helix and bee",
+   "detail": "The Genetic Industry helix in honey colours with gene rungs, a bee flying past. Early direction, 40 px, same size as the Trees logo. Pick one and I finish only that one at this pixel size.",
+   "ask": "Is this the direction for the Complicated Bees Unofficial logo?",
+   "images": [
+    {
+     "src": "b_helix_bee_480.png",
+     "caption": "40 px drawn 12x"
+    },
+    {
+     "src": "b_helix_bee_family.png",
+     "caption": "beside Complicated Trees and Genetic Industry"
+    },
+    {
+     "src": "b_helix_bee_small.png",
+     "caption": "real size and 2x",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "c_flower_bee",
+   "title": "Icon direction C: flower on a twisted stem",
+   "detail": "Echoes the Trees helix trunk: a flower whose stem twists like DNA, a bee coming in to it. Early direction, 40 px, same size as the Trees logo. Pick one and I finish only that one at this pixel size.",
+   "ask": "Is this the direction for the Complicated Bees Unofficial logo?",
+   "images": [
+    {
+     "src": "c_flower_bee_480.png",
+     "caption": "40 px drawn 12x"
+    },
+    {
+     "src": "c_flower_bee_family.png",
+     "caption": "beside Complicated Trees and Genetic Industry"
+    },
+    {
+     "src": "c_flower_bee_small.png",
+     "caption": "real size and 2x",
+     "pixel": true
+    }
+   ]
+  }
+ ]
+}
