@@ -81,31 +81,32 @@ tasks.named('processResources') {
 
 tasks.named('jar') { from('LICENSE.txt') }
 
-if (mcTarget == '26.3') {
-    sourceSets {
-        verification {
-            java.srcDir 'src/gametest263/java'
-            resources.srcDir 'src/gametest263/resources'
-            compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
-            runtimeClasspath += output + compileClasspath + sourceSets.main.runtimeClasspath
-        }
+// GameTests for every target: the fuel checks in src/gametest, plus the target's own folder.
+// They load as a second mod, complicated_bees_checks, in the gameTestServer run only; none of it ships.
+sourceSets {
+    verification {
+        java.srcDir 'src/gametest/java'
+        java.srcDir mcTarget == '26.3' ? 'src/gametest263/java' : 'src/gametest26/java'
+        resources.srcDir 'src/gametest/resources'
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += output + compileClasspath + sourceSets.main.runtimeClasspath
     }
-    neoForge.addModdingDependenciesTo(sourceSets.verification)
-    def checkedMod = neoForge.mods.getByName('complicated_bees')
-    def checksMod = neoForge.mods.create('complicated_bees_checks') { sourceSet sourceSets.verification }
-    def ordinaryMods = [checkedMod]
+}
+neoForge.addModdingDependenciesTo(sourceSets.verification)
+def checkedMod = neoForge.mods.getByName('complicated_bees')
+def checksMod = neoForge.mods.create('complicated_bees_checks') { sourceSet sourceSets.verification }
+def ordinaryMods = [checkedMod]
 
-    neoForge.runs.client.loadedMods = ordinaryMods
-    neoForge.runs.server.loadedMods = ordinaryMods
-    neoForge.runs {
-        gameTestServer {
-            type = 'gameTestServer'
-            gameDirectory = project.file('run/26.3/gametest')
-            loadedMods = [checkedMod, checksMod]
-            systemProperty 'neoforge.enabledGameTestNamespaces', 'complicated_bees_checks'
-            jvmArgument '-Xmx4G'
-            jvmArgument '-XX:ActiveProcessorCount=4'
-        }
+neoForge.runs.client.loadedMods = ordinaryMods
+neoForge.runs.server.loadedMods = ordinaryMods
+neoForge.runs {
+    gameTestServer {
+        type = 'gameTestServer'
+        gameDirectory = project.file("run/${mcTarget}/gametest")
+        loadedMods = [checkedMod, checksMod]
+        systemProperty 'neoforge.enabledGameTestNamespaces', 'complicated_bees_checks'
+        jvmArgument '-Xmx4G'
+        jvmArgument '-XX:ActiveProcessorCount=4'
     }
 }
 

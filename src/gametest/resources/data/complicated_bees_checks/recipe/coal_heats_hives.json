@@ -1,0 +1,6 @@
+{
+  "type": "complicated_bees:temp_unit",
+  "input": "minecraft:coal",
+  "temp_change": "up_1",
+  "use_chance": 1.0
+}
