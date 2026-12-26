@@ -10,6 +10,7 @@ import java.util.Map;
 import java.util.function.Consumer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
@@ -44,12 +45,19 @@ final class FuelChecks {
         h.succeed();
     }
 
-    /** The coal recipe comes from this test mod: no recipe of the mod itself takes coal. */
+    /**
+     * The coal recipe comes from this test mod: no recipe of the mod itself takes coal. The hive learns its level when its
+     * block entity loads, a tick after it is placed, so the unit is only used after that.
+     */
     private static void temperatureUnit(GameTestHelper h, ItemStack fuel, ItemStack left) {
         var level = h.getLevel();
         var center = h.absolutePos(SPOT);
         h.setBlock(SPOT, BlocksRegistration.MELLARIUM_CONTROLLER.get());
         h.setBlock(SPOT.above(), BlocksRegistration.MELLARIUM_TEMP_UNIT.get());
+        h.runAfterDelay(5, () -> useTemperatureUnit(h, level, center, fuel, left));
+    }
+
+    private static void useTemperatureUnit(GameTestHelper h, ServerLevel level, BlockPos center, ItemStack fuel, ItemStack left) {
         new MellariumLogic(level, center, null);
         var unit = (MellariumTempUnitBlockEntity) level.getBlockEntity(center.above());
         h.assertTrue(unit.getLogic() != null && unit.getLogic().getController().isPresent(), "the temperature unit belongs to a Mellarium");
