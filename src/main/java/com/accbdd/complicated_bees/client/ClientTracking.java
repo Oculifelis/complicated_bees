@@ -9,7 +9,8 @@ public final class ClientTracking {
         switch (packet.updateType()) {
             case SPECIES -> {
                 BreedingTracker.CLIENT_INSTANCE.getDiscoveredSpecies().add(packet.loc());
-                com.accbdd.complicated_bees.port.TargetClient.toast(new DiscoverToast(SpeciesRegistration.getFromIdentifier(packet.loc())));
+                var species = SpeciesRegistration.getFromIdentifier(packet.loc());
+                if (species != null) com.accbdd.complicated_bees.port.TargetClient.toast(new DiscoverToast(species));
                 BreedingTracker.fireClientListeners();
             }
             case MUTATION -> BreedingTracker.CLIENT_INSTANCE.getDiscoveredMutations().add(packet.loc());
