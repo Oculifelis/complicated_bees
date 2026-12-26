@@ -46,6 +46,7 @@ public final class VerificationChecks {
         FUNCTIONS.register(TESTS.get(9), () -> TransferChecks::nest);
         FUNCTIONS.register(TESTS.get(10), () -> TransferChecks::compost);
         FUNCTIONS.register(TESTS.get(11), () -> TransferChecks::cells);
+        FuelChecks.tests().forEach((name, test) -> FUNCTIONS.register(name, () -> test));
     }
 
     public VerificationChecks(IEventBus bus) {
@@ -55,7 +56,9 @@ public final class VerificationChecks {
 
     private static void registerTests(RegisterGameTestsEvent event) {
         Holder<TestEnvironmentDefinition<?>> environment = event.registerEnvironment(id("default"), new TestEnvironmentDefinition.AllOf(List.of()));
-        for (String name : TESTS) {
+        var names = new java.util.ArrayList<>(TESTS);
+        names.addAll(FuelChecks.tests().keySet());
+        for (String name : names) {
             ResourceKey<Consumer<GameTestHelper>> function = ResourceKey.create(Registries.TEST_FUNCTION, id(name));
             event.registerTest(id(name), new FunctionGameTestInstance(function, new TestData<>(environment, id("arena"), 40, 0, true)));
         }
