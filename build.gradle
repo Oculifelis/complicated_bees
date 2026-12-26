@@ -43,8 +43,8 @@ configurations { runtimeClasspath.extendsFrom localRuntime }
 neoForge {
     version = neoVersion
     runs {
-        client { client(); gameDirectory = file("run/${mcTarget}/client"); jvmArgument '-Xmx2G'; jvmArgument '-XX:ActiveProcessorCount=4'; programArguments.addAll '--width', '1280', '--height', '900' }
-        server { server(); programArgument '--nogui'; gameDirectory = file("run/${mcTarget}/server"); jvmArgument '-Xmx2G'; jvmArgument '-XX:ActiveProcessorCount=4' }
+        client { client(); gameDirectory = file("run/$mcTarget/client"); jvmArgument '-Xmx2G'; jvmArgument '-XX:ActiveProcessorCount=4'; programArguments.addAll '--width', '1280', '--height', '900' }
+        server { server(); programArgument '--nogui'; gameDirectory = file("run/$mcTarget/server"); jvmArgument '-Xmx2G'; jvmArgument '-XX:ActiveProcessorCount=4' }
         configureEach { logLevel = org.slf4j.event.Level.INFO }
     }
     mods {
