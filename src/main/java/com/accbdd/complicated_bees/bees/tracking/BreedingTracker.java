@@ -103,6 +103,8 @@ public class BreedingTracker extends SavedData implements IBreedingTracker {
 
     @Override
     public void discover(Species species) {
+        // A bee item with no species data is not a discovery
+        if (species == null || species == Species.INVALID) return;
         if (!isDiscovered(species)) {
             Identifier loc = SpeciesRegistration.getIdentifier(species);
             discoveredSpecies.add(loc);
