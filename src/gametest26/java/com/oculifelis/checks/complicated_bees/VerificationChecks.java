@@ -23,13 +23,16 @@ public final class VerificationChecks {
 
     public VerificationChecks(IEventBus bus) {
         FuelChecks.tests().forEach((name, test) -> FUNCTIONS.register(name, () -> test));
+        DiscoveryChecks.tests().forEach((name, test) -> FUNCTIONS.register(name, () -> test));
         FUNCTIONS.register(bus);
         bus.addListener(VerificationChecks::registerTests);
     }
 
     private static void registerTests(RegisterGameTestsEvent event) {
         Holder<TestEnvironmentDefinition<?>> environment = event.registerEnvironment(id("default"), new TestEnvironmentDefinition.AllOf(List.of()));
-        for (String name : FuelChecks.tests().keySet()) {
+        var names = new java.util.ArrayList<>(FuelChecks.tests().keySet());
+        names.addAll(DiscoveryChecks.tests().keySet());
+        for (String name : names) {
             ResourceKey<Consumer<GameTestHelper>> function = ResourceKey.create(Registries.TEST_FUNCTION, id(name));
             event.registerTest(id(name), new FunctionGameTestInstance(function, new TestData<>(environment, id("arena"), 40, 0, true)));
         }
